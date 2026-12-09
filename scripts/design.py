@@ -18,6 +18,7 @@ PROJECT = "RedPitaya_65-16_Clock_DIO_Breakout"
 TITLE = "Red Pitaya STEMlab 65-16 TI Clock and DIO Breakout"
 REV = "A"
 DATE = "2026-10-27"
+SILK_DATE = "2026-12"   # date printed with the revision on the silkscreen
 STOCK_DATE = DATE
 
 # key: (MPN, LCSC, JLC class)

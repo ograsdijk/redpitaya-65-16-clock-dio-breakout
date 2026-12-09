@@ -90,6 +90,9 @@ decision and its source.
     on every channel.
   - LVDS pair U1 -> E2 at 13.44 mm on each side.
   - Socket pins on the RP header grid, the BNC row and edge, and the M3 holes.
+  - Silkscreen at JLC's legend minimums: lines 0.15 mm, text 1.0 mm high with
+    0.15 mm strokes, and at least 0.15 mm from every pad (KiCad's DRC checks none
+    of these).
 - **`scripts/check_cpl.py`:** every CPL position against the board, and the JLC
   rotation of each orientation-sensitive part.
 - **`audit_bom.py`:** BOM/CPL/hand-fit coverage.

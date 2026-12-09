@@ -24,6 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 KICAD_BIN = os.environ.get("KICAD_BIN") or os.path.join(os.environ["LOCALAPPDATA"], "Programs", "KiCad", "10.0", "bin")
 FPBASE = os.path.join(KICAD_BIN, "..", "share", "kicad", "footprints")
 PRJ_FP = os.path.join(HERE, "..", "hardware", "RPBNC.pretty")
+SILK_W = 0.15   # JLC legend minimums: 0.15 mm line, 1.0 mm text height, 0.15 mm stroke
+SILK_H = 1.0
 MM = pcbnew.FromMM
 LAYER = {"F.Cu": pcbnew.F_Cu, "In1.Cu": pcbnew.In1_Cu, "In2.Cu": pcbnew.In2_Cu, "B.Cu": pcbnew.B_Cu}
 CU = list(LAYER)
@@ -52,6 +54,10 @@ def load_fp(fpid):
     if fp is None:
         raise SystemExit(f"footprint not found: {fpid}")
     fp.SetFPID(pcbnew.LIB_ID(lib, name))
+    # JLC legend minimum: 0.15 mm lines. KiCad's library draws silkscreen at 0.12 mm.
+    for g in fp.GraphicalItems():
+        if g.GetLayer() in (pcbnew.F_SilkS, pcbnew.B_SilkS) and isinstance(g, pcbnew.PCB_SHAPE):
+            g.SetWidth(max(g.GetWidth(), MM(SILK_W)))
     return fp
 
 
@@ -415,14 +421,15 @@ def build(out_path):
         t.SetText(txt)
         t.SetPosition(vec(*layout.k(x, y)))
         t.SetLayer(layer)
+        size = max(size, SILK_H)
         t.SetTextSize(pcbnew.VECTOR2I(MM(size), MM(size)))
-        t.SetTextThickness(MM(max(0.12, size * 0.15)))
+        t.SetTextThickness(MM(max(SILK_W, size * 0.15)))
         t.SetHorizJustify(just)
         t.SetTextAngleDegrees(angle)
         board.Add(t)
         texts.append(t)
 
-    def silk_line(a, b, w=0.12):
+    def silk_line(a, b, w=SILK_W):
         s = pcbnew.PCB_SHAPE(board, pcbnew.SHAPE_T_SEGMENT)
         s.SetStart(vec(*layout.k(*a))); s.SetEnd(vec(*layout.k(*b)))
         s.SetLayer(pcbnew.F_SilkS); s.SetWidth(MM(w))
@@ -432,27 +439,29 @@ def build(out_path):
         X = layout.PLACE[ref][0]
         silk(X, -11.0, 1.0, layout.BNC_LABEL[ref])
     # Fan seat: a note on the E2 rail (FAN_SEAT in layout.py gives the outline).
-    silk(32.0, 49.2, 0.8, "60 mm FAN SEAT (GLUE ON BOTH RAILS)")
-    silk(70.0, 67.5, 1.0, "RP 65-16 TI BNC BREAKOUT REV A")
+    silk(32.0, 49.2, 1.0, "60 mm FAN SEAT (GLUE ON BOTH RAILS)")
+    silk(70.0, 67.5, 1.0, "RP 65-16 TI CLOCK/DIO BREAKOUT")
+    silk(70.0, 65.7, 1.0, f"REV {design.REV}  {design.SILK_DATE}  O. GRASDIJK")   # under the title
     jx, jy = layout.PLACE["JP1"][0], layout.PLACE["JP1"][1] + 2.54 + 2.05
-    silk(jx, jy, 0.8, "H")                        # column 1-2 = +3V3C
-    silk(jx + 2.54, jy, 0.8, "FILT")              # row 1-3-5 FILTA (lower), 2-4-6 FILTB (upper)
-    silk(jx + 5.08, jy, 0.8, "L")
-    silk(jx + 6.9, layout.PLACE["JP1"][1], 0.8, "A")         # row labels, right of JP1
-    silk(jx + 6.9, layout.PLACE["JP1"][1] + 2.54, 0.8, "B")
+    silk(jx, jy, 1.0, "H")                        # column 1-2 = +3V3C
+    silk(jx + 2.54, jy, 1.0, "FILT")              # row 1-3-5 FILTA (lower), 2-4-6 FILTB (upper)
+    silk(jx + 5.08, jy, 1.0, "L")
+    # No "A"/"B" letters beside the rows: at JLC's 1.0 mm minimum they don't fit between
+    # JP1 and R9 (1.99 mm from JP1's silkscreen to J4's courtyard, R9 alone needs 1.55 mm).
+    # The legend names the rows by JP1's pin-1 mark instead: row A = pins 1-3-5 (FILTA).
     # Filter legend up the left bridge, beside JP1 (LTC6957 datasheet Table 1, input
     # bandwidth by FILTA/FILTB). Rotated text: the first line is the leftmost.
-    legend = ["FILTER JP1: SHUNT ROW A AND ROW B EACH TO H OR L",
+    # Three lines at a 1.6 mm pitch: 1.0 mm text needs that to stay apart, and the
+    # bridge (X -3..2.5) has room for no more.
+    legend = ["JP1 ROW A = PIN-1 ROW; SHUNT A, B TO H OR L",
               "A=H B=H: 50 MHz BW (10 MHz SINE, AS SHIPPED)",
-              "A=L B=H: 160 MHz",
-              "A=H B=L: 500 MHz",
-              "A=L B=L: 1200 MHz"]
+              "A=L B=H 160, A=H B=L 500, A=L B=L 1200 MHz"]
     for n, line in enumerate(legend):
-        silk(-2.9 + 1.25 * n, 12.5, 0.8, line, just=pcbnew.GR_TEXT_H_ALIGN_LEFT, angle=90)
-    silk(layout.PLACE["J12"][0] + 1.27, 63.4, 0.8, "CLK_SEL")
-    silk(layout.PLACE["J12"][0] + 1.27, 59.4, 0.8, "ON=EXT")
-    silk(layout.PLACE["J13"][0] + 1.0, 64.6, 0.8, "FAN 5V")
-    silk(layout.PLACE["J4"][0] + 1.7, layout.PLACE["J4"][1], 0.8, "<- 1  E2 PASS-THROUGH (23/24 NC)",
+        silk(-2.9 + 1.6 * n, 12.5, 1.0, line, just=pcbnew.GR_TEXT_H_ALIGN_LEFT, angle=90)
+    silk(layout.PLACE["J12"][0] + 1.27, 64.1, 1.0, "CLK_SEL")
+    silk(layout.PLACE["J12"][0] + 1.27, 58.7, 1.0, "ON=EXT")
+    silk(layout.PLACE["J13"][0] + 1.0, 64.6, 1.0, "FAN 5V")
+    silk(layout.PLACE["J4"][0] + 1.7, layout.PLACE["J4"][1], 1.0, "<- 1  E2 PASS-THROUGH (23/24 NC)",
          just=pcbnew.GR_TEXT_H_ALIGN_LEFT)
 
     text_boxes = []

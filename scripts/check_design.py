@@ -138,6 +138,28 @@ def main():
         check(abs(MM(q.x) - layout.k(X, Y)[0]) < 0.005 and abs(MM(q.y) - layout.k(X, Y)[1]) < 0.005,
               f"{ref} on RP hole ({X}, {Y})")
 
+    # JLC legend minimums (KiCad's DRC checks none of these): 0.15 mm lines, text at least
+    # 1.0 mm high with 0.15 mm strokes, and 0.15 mm from any pad on the same side.
+    SILK = (pcbnew.F_SilkS, pcbnew.B_SilkS)
+    items = [d for d in b.GetDrawings() if d.GetLayer() in SILK]
+    items += [g for f in b.GetFootprints() for g in f.GraphicalItems() if g.GetLayer() in SILK]
+    items += [t for f in b.GetFootprints() for t in (f.Reference(), f.Value())
+              if t.IsVisible() and t.GetLayer() in SILK]
+    thin = [i for i in items if isinstance(i, pcbnew.PCB_TEXT)
+            and (MM(i.GetTextHeight()) < 0.999 or MM(i.GetTextThickness()) < 0.149)]
+    thin += [i for i in items if not isinstance(i, pcbnew.PCB_TEXT) and MM(i.GetWidth()) < 0.149]
+    check(not thin, f"silkscreen at JLC minimums ({len(thin)} items below)")
+    gap = pcbnew.FromMM(0.15)
+    close = []
+    for i in items:
+        cu = pcbnew.F_Cu if i.GetLayer() == pcbnew.F_SilkS else pcbnew.B_Cu
+        shape = i.GetEffectiveShape()
+        for f in b.GetFootprints():
+            for p in f.Pads():
+                if p.IsOnLayer(cu) and shape.Collide(p.GetEffectiveShape(cu), gap):
+                    close.append(f"{f.GetReference()}.{p.GetNumber()}")
+    check(not close, f"silkscreen 0.15 mm from pads ({', '.join(sorted(set(close))[:8])})")
+
     if fails:
         raise SystemExit(f"check_design: {len(fails)} failures")
     print("check_design: all assertions pass")
