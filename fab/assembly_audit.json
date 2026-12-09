@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-09T14:17:35.663894+00:00",
+  "errors": [],
+  "physical_refs": 35,
+  "assembly_refs": 28,
+  "hand_fit_refs": [
+    "J10",
+    "J11",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9"
+  ],
+  "synthetic_refs": [],
+  "live_stock": []
+}

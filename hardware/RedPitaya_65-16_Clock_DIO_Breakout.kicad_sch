@@ -1,0 +1,8791 @@
+(kicad_sch
+	(version 20250610)
+	(generator "rp_bnc_generator")
+	(generator_version "10.0")
+	(uuid "e2952077-c912-7b24-358e-c0e8bb87e119")
+	(paper "A2")
+	(title_block
+		(title "Red Pitaya STEMlab 65-16 TI Clock and DIO Breakout")
+		(date "2026-10-27")
+		(rev "A")
+		(company "")
+		(comment 1 "Red Pitaya 65-16 TI daughter board: 10 MHz -> LTC6957-2 -> ext clock; DIO0-5 to BNC.")
+		(comment 2 "DIO BNCs are unprotected 3.3 V FPGA pins.")
+	)
+	(lib_symbols
+		(symbol "RPBNC:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts (xy -2.032 0.762) (xy 2.032 0.762))
+					(stroke (width 0.508) (type default))
+					(fill (type none))
+				)
+				(polyline
+					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
+					(stroke (width 0.508) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:LTC6957-2"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LTC6957-2"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTC6957-2_0_1"
+				(rectangle
+					(start -10.16 -8.89)
+					(end 10.16 8.89)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "LTC6957-2_1_1"
+				(pin passive line
+					(at -12.7 6.35 0)
+					(length 2.54)
+					(name "IN+" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7 3.81 0)
+					(length 2.54)
+					(name "IN-" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7 1.27 0)
+					(length 2.54)
+					(name "FILTA" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7 -1.27 0)
+					(length 2.54)
+					(name "FILTB" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7 -3.81 0)
+					(length 2.54)
+					(name "SD1" (effects (font (size 1.27 1.27))))
+					(number "12" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7 -6.35 0)
+					(length 2.54)
+					(name "SD2" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7 6.35 180)
+					(length 2.54)
+					(name "OUT1+" (effects (font (size 1.27 1.27))))
+					(number "11" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7 3.81 180)
+					(length 2.54)
+					(name "OUT1-" (effects (font (size 1.27 1.27))))
+					(number "10" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7 1.27 180)
+					(length 2.54)
+					(name "OUT2+" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "OUT2-" (effects (font (size 1.27 1.27))))
+					(number "9" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0.0 11.43 270)
+					(length 2.54)
+					(name "V+" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0.0 -11.43 90)
+					(length 2.54)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:TPS7A20"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS7A20"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS7A20_0_1"
+				(rectangle
+					(start -7.62 -3.81)
+					(end 7.62 3.81)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "TPS7A20_1_1"
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "IN" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "EN" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "OUT" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name "NC" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0.0 -6.35 90)
+					(length 2.54)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:Conn_Coax"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 0.508)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coax"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coax_0_1"
+				(circle
+					(center 0 0)
+					(radius 3.302)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+				(circle
+					(center 0 0)
+					(radius 0.762)
+					(stroke (width 0.254) (type default))
+					(fill (type outline))
+				)
+				(polyline
+					(pts (xy 0 -3.302) (xy 0 -5.08))
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "Conn_Coax_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "In" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "Ext" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:Conn_02x03"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x03"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x03_0_1"
+				(rectangle
+					(start -2.54 -3.81)
+					(end 2.54 3.81)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "Conn_02x03_1_1"
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "Pin_1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "Pin_2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 0.0 0)
+					(length 2.54)
+					(name "Pin_3" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 0.0 180)
+					(length 2.54)
+					(name "Pin_4" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "Pin_5" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "Pin_6" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:Conn_02x13"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x13"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x13_0_1"
+				(rectangle
+					(start -2.54 -16.51)
+					(end 2.54 16.51)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "Conn_02x13_1_1"
+				(pin passive line
+					(at -5.08 15.24 0)
+					(length 2.54)
+					(name "Pin_1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 15.24 180)
+					(length 2.54)
+					(name "Pin_2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 2.54)
+					(name "Pin_3" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 12.7 180)
+					(length 2.54)
+					(name "Pin_4" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 2.54)
+					(name "Pin_5" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 10.16 180)
+					(length 2.54)
+					(name "Pin_6" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 2.54)
+					(name "Pin_7" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 2.54)
+					(name "Pin_8" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(name "Pin_9" (effects (font (size 1.27 1.27))))
+					(number "9" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 2.54)
+					(name "Pin_10" (effects (font (size 1.27 1.27))))
+					(number "10" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "Pin_11" (effects (font (size 1.27 1.27))))
+					(number "11" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "Pin_12" (effects (font (size 1.27 1.27))))
+					(number "12" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 0.0 0)
+					(length 2.54)
+					(name "Pin_13" (effects (font (size 1.27 1.27))))
+					(number "13" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 0.0 180)
+					(length 2.54)
+					(name "Pin_14" (effects (font (size 1.27 1.27))))
+					(number "14" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "Pin_15" (effects (font (size 1.27 1.27))))
+					(number "15" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "Pin_16" (effects (font (size 1.27 1.27))))
+					(number "16" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "Pin_17" (effects (font (size 1.27 1.27))))
+					(number "17" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 2.54)
+					(name "Pin_18" (effects (font (size 1.27 1.27))))
+					(number "18" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 2.54)
+					(name "Pin_19" (effects (font (size 1.27 1.27))))
+					(number "19" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 2.54)
+					(name "Pin_20" (effects (font (size 1.27 1.27))))
+					(number "20" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 2.54)
+					(name "Pin_21" (effects (font (size 1.27 1.27))))
+					(number "21" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 2.54)
+					(name "Pin_22" (effects (font (size 1.27 1.27))))
+					(number "22" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 2.54)
+					(name "Pin_23" (effects (font (size 1.27 1.27))))
+					(number "23" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -12.7 180)
+					(length 2.54)
+					(name "Pin_24" (effects (font (size 1.27 1.27))))
+					(number "24" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -15.24 0)
+					(length 2.54)
+					(name "Pin_25" (effects (font (size 1.27 1.27))))
+					(number "25" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 5.08 -15.24 180)
+					(length 2.54)
+					(name "Pin_26" (effects (font (size 1.27 1.27))))
+					(number "26" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:Conn_01x02"
+			(pin_numbers
+				(hide no)
+			)
+			(pin_names
+				(offset 1.27)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_0_1"
+				(rectangle
+					(start -1.27 -3.81)
+					(end 1.27 3.81)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(pin passive line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "Pin_1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "Pin_2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "RPBNC:MountingHole"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 -18 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke (width 0.254) (type default))
+					(fill (type none))
+				)
+			)
+			(symbol "MountingHole_1_1"
+
+			)
+		)
+
+	)
+	(rectangle
+		(start 20 45)
+		(end 460 157)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "821507b1-382e-a741-725a-cd0153ceab6f")
+	)
+	(text "E1 (DIO) -> 0 OHM LINKS -> DIO0..DIO5 BNCs"
+		(exclude_from_sim no)
+		(at 21.5 43.8 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left bottom)
+		)
+		(uuid "5488aa18-7f55-b172-77b3-286a4af217ae")
+	)
+	(rectangle
+		(start 20 168)
+		(end 460 220)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "571afa12-8746-747e-3dd1-a540dfd0b062")
+	)
+	(text "E2: CLK PAIR 23/24, CLK_SEL 21 (J12), +5 V FAN (J13). J4 = UNPOPULATED PASS-THROUGH (NO CLK PAIR)"
+		(exclude_from_sim no)
+		(at 21.5 166.8 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8c2cc8f-df8d-a7e1-6c46-c89fe9d77a01")
+	)
+	(rectangle
+		(start 20 238)
+		(end 520 338)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6200427b-4e7d-6f14-fa60-1d3fa90f3e16")
+	)
+	(text "10 MHz SINE -> 50 OHM -> LTC6957-2 (ADI DC1765A-B COPY) -> LVDS -> E2 23/24. FILTA/FILTB ON JP1, OUT2 OFF"
+		(exclude_from_sim no)
+		(at 21.5 236.8 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left bottom)
+		)
+		(uuid "93f08111-f216-4616-b18c-10547eb8d604")
+	)
+	(rectangle
+		(start 20 352)
+		(end 320 392)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0212df97-8ccf-f5a2-1a81-f8e7b38b10dc")
+	)
+	(text "+3V3C: TPS7A2033 LOW-NOISE LDO FROM E2 +5 V"
+		(exclude_from_sim no)
+		(at 21.5 350.8 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left bottom)
+		)
+		(uuid "86d76d96-1174-2a93-c0aa-1e84f70d83df")
+	)
+	(text "Red Pitaya STEMlab 65-16 TI Clock and DIO Breakout   Rev A"
+		(exclude_from_sim no)
+		(at 20.32 25.4 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbbb6fd6-85e6-7e05-44f3-602793391495")
+	)
+	(text "Target: Red Pitaya STEMlab 65-16 TI (schematic V1r3). J1/J2 mate E1/E2 from above."
+		(exclude_from_sim no)
+		(at 340.36 361.95 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0c7f7d3-0682-f594-5014-88591aa4a308")
+	)
+	(text "10 MHz sine -> 50 ohm -> LTC6957-2 (DC1765A-B copy) -> LVDS -> E2 23/24 -> LMK03318 PRIREF."
+		(exclude_from_sim no)
+		(at 340.36 367.03 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "c87d72e7-624a-1f4d-6737-5de5e84ad393")
+	)
+	(text "LMK03318 must be configured for a 10 MHz reference; CLK_SEL jumper (J12) fitted selects it."
+		(exclude_from_sim no)
+		(at 340.36 372.11 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "617a028c-a38b-4a8b-f477-ddd564870f64")
+	)
+	(text "DIO BNCs connect straight to the Zynq: 3.3 V only, no protection. 0 ohm links R20-R25."
+		(exclude_from_sim no)
+		(at 340.36 377.19 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b17b3e8-0e47-4ebb-37d5-d2784de07b9a")
+	)
+	(text "E2 +5 V feeds the fan and the LDO; RP limits E2 +5 V draw to 0.5 A."
+		(exclude_from_sim no)
+		(at 340.36 382.27 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f913058-1111-592f-de47-5468302be550")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_02x13")
+		(at 44.45 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "429ec22e-646c-244b-cb67-1aff0fbdcc17")
+		(property "Reference" "J1"
+			(at 44.45 53.190000000000005 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "E1"
+			(at 44.45 97.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x13_P2.54mm_Vertical"
+			(at 44.45 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mates RP E1 (DIO). 8.5 mm 2x13 socket on the bottom side"
+			(at 44.45 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C64320"
+			(at 44.45 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2.54-2*13PFemale"
+			(at 44.45 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 44.45 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b127101-147f-bf23-bedd-eea3845201b0")
+		)
+		(pin "2"
+			(uuid "e3d6d386-a3d6-517b-ab84-6b09fc8af30d")
+		)
+		(pin "3"
+			(uuid "1fafdf7a-cb1d-82ac-a016-d033c99152a4")
+		)
+		(pin "4"
+			(uuid "659e3230-87bc-9588-02f7-93eca6bda8b8")
+		)
+		(pin "5"
+			(uuid "f5b5e12b-4e43-878c-ee14-2b44e6f65bed")
+		)
+		(pin "6"
+			(uuid "ff74dff5-8ee4-697d-1cba-5a533a338a48")
+		)
+		(pin "7"
+			(uuid "b88ad0c1-baac-61c4-9c9e-d896d7698340")
+		)
+		(pin "8"
+			(uuid "7b79ec63-a111-e1e4-3beb-2696982c1f96")
+		)
+		(pin "9"
+			(uuid "5ad0e484-39f5-6a84-392d-be04e5559427")
+		)
+		(pin "10"
+			(uuid "d6a64bd0-5189-0153-e0b5-5540bdcab563")
+		)
+		(pin "11"
+			(uuid "607c8f37-b764-19c9-218f-8a06e94fb04e")
+		)
+		(pin "12"
+			(uuid "1da1bec6-ff94-5452-d1bc-728bafb5c5b1")
+		)
+		(pin "13"
+			(uuid "26ac6d25-8818-f06f-21fe-6dd2eb638fe6")
+		)
+		(pin "14"
+			(uuid "c86409c0-f2b0-af0b-1ef4-14f67b70dfd2")
+		)
+		(pin "15"
+			(uuid "998e01b0-536e-b7ce-142d-633efaa0086e")
+		)
+		(pin "16"
+			(uuid "3e60f5b2-bfc7-ecfc-ff35-e60219565544")
+		)
+		(pin "17"
+			(uuid "9695462f-fa68-f576-956a-15212bff0474")
+		)
+		(pin "18"
+			(uuid "2c6485c9-c0d1-6d5d-3efb-652a0797e909")
+		)
+		(pin "19"
+			(uuid "286fbc59-38d7-6fb3-42aa-b46ca54d7a28")
+		)
+		(pin "20"
+			(uuid "4bc5af52-b7ad-b4b5-c22f-a36d53f00f40")
+		)
+		(pin "21"
+			(uuid "ef5b4712-2c15-6bb3-d06a-753f87542707")
+		)
+		(pin "22"
+			(uuid "fe03d471-7a1f-b588-8208-fe523b886d01")
+		)
+		(pin "23"
+			(uuid "c6fc63b6-b822-56d0-8625-030c94a26c1b")
+		)
+		(pin "24"
+			(uuid "56364815-60d2-085f-e02f-359a0cc8cc32")
+		)
+		(pin "25"
+			(uuid "ac99deb1-d989-71e0-dfd5-f846eed068df")
+		)
+		(pin "26"
+			(uuid "5e17797c-f2d6-b81e-ef7a-3e9ab5d46b1f")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 39.37 59.69) (xy 36.83 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6dcb463-15f4-9a75-a182-265e2f4b5e40")
+	)
+	(label "+3V3"
+		(at 36.83 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e20390bd-9256-926a-82db-f4c8c8a4569d")
+	)
+	(wire
+		(pts
+			(xy 49.53 59.69) (xy 52.07 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8305aa6-a88a-8551-3c9e-901b150fc2e5")
+	)
+	(label "+3V3"
+		(at 52.07 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad8aad9d-c1a3-cec0-f748-5cf8b7457f73")
+	)
+	(wire
+		(pts
+			(xy 39.37 62.23) (xy 36.83 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00c03160-158d-565a-e55e-4eade97e669d")
+	)
+	(label "DIO0_P"
+		(at 36.83 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f3e59db-f87b-a66e-b66f-bf1a7bb6cbec")
+	)
+	(no_connect
+		(at 49.53 62.23)
+		(uuid "88469a1a-167d-5630-2ecb-d3c4f9bab1c3")
+	)
+	(wire
+		(pts
+			(xy 39.37 64.77) (xy 36.83 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d4a9d3-480d-e986-8191-c38a4d4b58c9")
+	)
+	(label "DIO1_P"
+		(at 36.83 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "48505068-5c21-3d4e-41a2-7e22d80a8cf0")
+	)
+	(no_connect
+		(at 49.53 64.77)
+		(uuid "6247849e-d95d-4aa6-33d5-98f0affb021d")
+	)
+	(wire
+		(pts
+			(xy 39.37 67.31) (xy 36.83 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d6ae37-49fb-97a3-3917-222642cbcc75")
+	)
+	(label "DIO2_P"
+		(at 36.83 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "89e0976f-5860-fadf-2476-68a5614aa409")
+	)
+	(no_connect
+		(at 49.53 67.31)
+		(uuid "ef945fcc-1ee4-9d02-23c9-8a999adfc411")
+	)
+	(wire
+		(pts
+			(xy 39.37 69.85) (xy 36.83 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bec9b17-5e07-184b-6d20-19e51285e320")
+	)
+	(label "DIO3_P"
+		(at 36.83 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61aff6ff-bd58-96c9-1b3f-07f16d4f6a8e")
+	)
+	(no_connect
+		(at 49.53 69.85)
+		(uuid "438f3487-35bc-1e5d-575c-57f1a627163e")
+	)
+	(wire
+		(pts
+			(xy 39.37 72.39) (xy 36.83 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fa96a77-60dc-ac52-7573-e6cb8ab6366a")
+	)
+	(label "DIO4_P"
+		(at 36.83 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b779b9e8-906b-1623-8d4b-714cc1ed8230")
+	)
+	(no_connect
+		(at 49.53 72.39)
+		(uuid "62f06e28-3de4-f7c4-c106-037f82b598c0")
+	)
+	(wire
+		(pts
+			(xy 39.37 74.93) (xy 36.83 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736acda7-9b4e-a4fd-2249-065c0a864b02")
+	)
+	(label "DIO5_P"
+		(at 36.83 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87585197-71db-8a67-9bac-aa8f73603107")
+	)
+	(no_connect
+		(at 49.53 74.93)
+		(uuid "04458372-3826-fcf9-0128-b4b48340358d")
+	)
+	(no_connect
+		(at 39.37 77.47)
+		(uuid "d227fb61-3064-eb67-5a57-d1c9581775fe")
+	)
+	(no_connect
+		(at 49.53 77.47)
+		(uuid "9fc25788-0d64-196e-fac3-9a1802d2cdcf")
+	)
+	(no_connect
+		(at 39.37 80.01)
+		(uuid "4e8e404b-41e6-b5ab-7372-45826e30ee21")
+	)
+	(no_connect
+		(at 49.53 80.01)
+		(uuid "f6ee6100-2b57-a7b9-978e-6e3d2ca82f90")
+	)
+	(no_connect
+		(at 39.37 82.55)
+		(uuid "b840dde8-b7f4-b310-0a8e-89b95d8e907b")
+	)
+	(no_connect
+		(at 49.53 82.55)
+		(uuid "2e2525cf-1a6a-1315-1842-e3c53dc68f18")
+	)
+	(no_connect
+		(at 39.37 85.09)
+		(uuid "9d3ee6e9-88a1-31a1-02dd-8e3b80a738b2")
+	)
+	(no_connect
+		(at 49.53 85.09)
+		(uuid "43557977-6189-9d95-02f7-51fc38d94d5f")
+	)
+	(no_connect
+		(at 39.37 87.63)
+		(uuid "8d0ce6d1-8af2-16c3-e84e-204f9e40ce7f")
+	)
+	(no_connect
+		(at 49.53 87.63)
+		(uuid "625a766d-3604-275b-5721-2f5d606f1d48")
+	)
+	(wire
+		(pts
+			(xy 39.37 90.17) (xy 36.83 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "458d3955-eb88-07cb-a3eb-f68b3a30aa86")
+	)
+	(label "GND"
+		(at 36.83 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "279903b6-94ac-7b74-d6b3-f2de981bc6bc")
+	)
+	(wire
+		(pts
+			(xy 49.53 90.17) (xy 52.07 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f075c9-9b0c-6187-03a4-bc54bfdd4d57")
+	)
+	(label "GND"
+		(at 52.07 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5580de4-06a2-d6e3-327c-ab1189130aae")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 96.52 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "71f8f38c-bb9b-5207-40ba-96946e4e2af9")
+		(property "Reference" "R20"
+			(at 99.32 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 99.32 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 96.52 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO0_P series link; swap for a series R or lift to disconnect"
+			(at 96.52 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 96.52 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 96.52 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 96.52 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af036aa9-7f7f-621c-f1fb-318cf1296c96")
+		)
+		(pin "2"
+			(uuid "a119ba3c-7a3f-45a6-d286-daf9132d810b")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 96.52 71.12) (xy 96.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c8d6f8c-81ea-0728-7bb1-77a8158bba99")
+	)
+	(label "DIO0_P"
+		(at 96.52 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a3e787f-acf9-8484-556e-3d1db888cb89")
+	)
+	(wire
+		(pts
+			(xy 96.52 78.74) (xy 96.52 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09c5ac52-ebba-3793-5b5e-cb2677736ba7")
+	)
+	(label "DIO0_BNC"
+		(at 96.52 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e388c094-2edb-034f-0929-e32ee23af29d")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 148.59 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "819b2c08-c0c4-3ebd-7dc4-54067096eeb5")
+		(property "Reference" "R21"
+			(at 151.39000000000001 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 151.39000000000001 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 148.59 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO1_P series link; swap for a series R or lift to disconnect"
+			(at 148.59 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 148.59 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 148.59 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 148.59 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec6895fe-e11f-7cb4-6c4f-911ff1c9c935")
+		)
+		(pin "2"
+			(uuid "ca9f426a-e5d9-f953-d49f-0c0b6e405e59")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 148.59 71.12) (xy 148.59 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d213511a-df30-9020-bee1-99859113821e")
+	)
+	(label "DIO1_P"
+		(at 148.59 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec309f06-e06f-b66e-499e-7d6735dcdc4d")
+	)
+	(wire
+		(pts
+			(xy 148.59 78.74) (xy 148.59 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba4c9b58-238b-2d8d-4ef5-300892341520")
+	)
+	(label "DIO1_BNC"
+		(at 148.59 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbd29527-4379-730f-7871-5318998d759d")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 200.66 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a78c046b-2987-d78e-06fc-46e9bb1da757")
+		(property "Reference" "R22"
+			(at 203.46 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 203.46 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 200.66 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO2_P series link; swap for a series R or lift to disconnect"
+			(at 200.66 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 200.66 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 200.66 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 200.66 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcb8d10b-f1bd-17a1-1a07-140b7d5871cb")
+		)
+		(pin "2"
+			(uuid "f5be0f44-3591-f1d0-46c1-990a2e20ba8b")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 71.12) (xy 200.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d9a2db-4554-5c96-c25f-3b62d31283e9")
+	)
+	(label "DIO2_P"
+		(at 200.66 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b3661ba-ffc2-e896-4f9a-838ebb35b900")
+	)
+	(wire
+		(pts
+			(xy 200.66 78.74) (xy 200.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431231b0-ed89-a750-0928-95496f05e277")
+	)
+	(label "DIO2_BNC"
+		(at 200.66 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99a54fd8-7880-b463-6d51-fe60f0157bfd")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 252.73 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "33f4b7bb-f41e-b81d-6d7f-a7cd9a9b28cc")
+		(property "Reference" "R23"
+			(at 255.53 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 255.53 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 252.73 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO3_P series link; swap for a series R or lift to disconnect"
+			(at 252.73 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 252.73 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 252.73 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 252.73 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b934cbb7-e394-0e76-154c-9398b73251d0")
+		)
+		(pin "2"
+			(uuid "e5eddf97-988a-b7aa-2ce0-c8d3f0c2c123")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 252.73 71.12) (xy 252.73 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eac92d5-4483-6afd-0800-b883e6a3fbd8")
+	)
+	(label "DIO3_P"
+		(at 252.73 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "124b8323-e6c4-e519-6601-53af66ad70f1")
+	)
+	(wire
+		(pts
+			(xy 252.73 78.74) (xy 252.73 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87fb99f0-bf54-d7d9-f383-fa16ff6a33b5")
+	)
+	(label "DIO3_BNC"
+		(at 252.73 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "990b2faa-98a3-54b4-b692-fea8cb1291b6")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 304.8 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "bf5e7e46-f0bc-3de9-227e-a8e5fdb0b6fe")
+		(property "Reference" "R24"
+			(at 307.6 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 307.6 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 304.8 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO4_P series link; swap for a series R or lift to disconnect"
+			(at 304.8 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 304.8 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 304.8 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 304.8 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b802127-f8c4-afe5-29b3-40c93a6ad93f")
+		)
+		(pin "2"
+			(uuid "21f8a2b9-94c2-f478-8843-10383cde5c9c")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 71.12) (xy 304.8 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1011e2f2-df37-1851-95d2-54e1fdd3038b")
+	)
+	(label "DIO4_P"
+		(at 304.8 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee19a0c4-a432-6fcb-d8a0-dbfdcb4e13a6")
+	)
+	(wire
+		(pts
+			(xy 304.8 78.74) (xy 304.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45456476-b706-7fc7-9e88-48b3905ae444")
+	)
+	(label "DIO4_BNC"
+		(at 304.8 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fac74380-1c3c-db98-06ef-9e69b9c688b2")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 356.87 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b5a24522-b438-8b37-04d1-710977867d4a")
+		(property "Reference" "R25"
+			(at 359.67 73.63000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 359.67 77.13000000000001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 356.87 89.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 91.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO5_P series link; swap for a series R or lift to disconnect"
+			(at 356.87 93.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 356.87 95.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 356.87 97.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 356.87 99.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "080d5589-839c-89f7-27b2-63431243e271")
+		)
+		(pin "2"
+			(uuid "9f5ff246-34b1-48b2-a9f8-306063f5aa12")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 356.87 71.12) (xy 356.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e51a460-842d-bc64-3cd4-3e87bf1bb627")
+	)
+	(label "DIO5_P"
+		(at 356.87 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce4e8689-d493-a944-aab3-c1a33031249f")
+	)
+	(wire
+		(pts
+			(xy 356.87 78.74) (xy 356.87 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fdfc86d-c6ba-afc8-1e9d-4013458faac7")
+	)
+	(label "DIO5_BNC"
+		(at 356.87 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a39bf9f-abc6-9681-1c74-68bac5327b55")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 44.45 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c91ae474-539d-3f64-a05f-da21a15c787a")
+		(property "Reference" "J6"
+			(at 44.45 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO0"
+			(at 44.45 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 44.45 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO0_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 44.45 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 44.45 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 44.45 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 44.45 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "acf069fb-773d-c1f1-9540-08434fa786d3")
+		)
+		(pin "2"
+			(uuid "07b9f05a-7a0d-2b2c-f8ce-14ca854d11a2")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 36.83 134.62) (xy 34.29 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beb0b8d3-0ba6-13dd-1a0b-7f283ef69a56")
+	)
+	(label "DIO0_BNC"
+		(at 34.29 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c194145-1cde-dde4-9c13-0036a93ec729")
+	)
+	(wire
+		(pts
+			(xy 44.45 142.24) (xy 44.45 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27171932-57f5-a04e-d92c-961ba27b0cd9")
+	)
+	(label "GND"
+		(at 44.45 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca5e3d45-9ee3-bbbc-1e4e-7fd9b18eb9e8")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 85.09 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c517469a-0103-5b93-f00e-2fe54d6366e5")
+		(property "Reference" "J7"
+			(at 85.09 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO1"
+			(at 85.09 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 85.09 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO1_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 85.09 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 85.09 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 85.09 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 85.09 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0af81a1-0829-e017-d7b0-18b97d815374")
+		)
+		(pin "2"
+			(uuid "557b3577-cbe5-fa79-8e95-7020344d0a23")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 77.47 134.62) (xy 74.93 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70ab24de-fb41-8a54-5f3f-ed41238b082d")
+	)
+	(label "DIO1_BNC"
+		(at 74.93 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7b9bca7-5243-d5ae-60b2-88cd973e4a0a")
+	)
+	(wire
+		(pts
+			(xy 85.09 142.24) (xy 85.09 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6979792f-10b8-c0f7-6679-442a597c0d8d")
+	)
+	(label "GND"
+		(at 85.09 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34d9d4e3-ce7d-1389-14a7-70083ab074a6")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 124.46 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ebc20cfb-d431-6890-6b17-ad735607eaa8")
+		(property "Reference" "J8"
+			(at 124.46 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO2"
+			(at 124.46 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 124.46 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO2_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 124.46 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 124.46 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 124.46 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 124.46 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3098681-d625-7fba-3b50-09c9c0a61bed")
+		)
+		(pin "2"
+			(uuid "d16f3758-9a8f-ffcd-ae07-cca8384d0ca3")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 116.84 134.62) (xy 114.3 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f408d80-9496-3bea-1d69-d9bcb651d79c")
+	)
+	(label "DIO2_BNC"
+		(at 114.3 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "384f2669-1a33-79be-e0a2-3e1140bcb402")
+	)
+	(wire
+		(pts
+			(xy 124.46 142.24) (xy 124.46 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02571fbd-1121-ee18-faac-8802e1e4f9c7")
+	)
+	(label "GND"
+		(at 124.46 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c95b48e6-10e4-237a-e841-1f7a4270ff98")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 165.1 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a834e963-924e-8945-e010-376dd4ae14c3")
+		(property "Reference" "J9"
+			(at 165.1 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO3"
+			(at 165.1 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 165.1 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO3_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 165.1 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 165.1 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 165.1 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 165.1 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9e46b91-01fc-ad9d-79c6-7149ca51f6d0")
+		)
+		(pin "2"
+			(uuid "c3835aa3-f10f-f761-d0c7-e238c9ddfdc6")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 157.48 134.62) (xy 154.94 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8427ddd9-96c0-29eb-ad06-387da1da01c7")
+	)
+	(label "DIO3_BNC"
+		(at 154.94 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4501cbed-8c6e-86c9-17f0-1ef5862a3a21")
+	)
+	(wire
+		(pts
+			(xy 165.1 142.24) (xy 165.1 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e159e5d-4382-7a17-b945-98e42c350443")
+	)
+	(label "GND"
+		(at 165.1 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "259d7829-e0c3-8166-83a7-5a772ab48425")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 204.47 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5a44a179-2876-6e01-f6ed-d1e212a09d61")
+		(property "Reference" "J10"
+			(at 204.47 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO4"
+			(at 204.47 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 204.47 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO4_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 204.47 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 204.47 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 204.47 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 204.47 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "265636b3-2deb-e637-dd09-1bdae8733843")
+		)
+		(pin "2"
+			(uuid "77006ef1-2022-a3e5-a6bb-cf322e534a39")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 196.85 134.62) (xy 194.31 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26077299-7de9-3dfb-668d-101dc3a7e125")
+	)
+	(label "DIO4_BNC"
+		(at 194.31 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1ea96d4b-e2b6-c337-39f9-316fc383b4f9")
+	)
+	(wire
+		(pts
+			(xy 204.47 142.24) (xy 204.47 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df93b67a-2482-ef7d-13d5-feaffac952f5")
+	)
+	(label "GND"
+		(at 204.47 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d09eaea7-f2b4-03bc-7583-8cb3f6423d4e")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 245.11 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e6e46165-011a-a809-d836-90cdc58370f8")
+		(property "Reference" "J11"
+			(at 245.11 120.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIO5"
+			(at 245.11 149.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 245.11 149.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 151.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIO5_P BNC. Direct to the FPGA: 3.3 V LVCMOS, abs max -0.4 to 3.85 V"
+			(at 245.11 153.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 245.11 155.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 245.11 157.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 245.11 159.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddcee4c5-d281-2193-f07b-73f2e4b70476")
+		)
+		(pin "2"
+			(uuid "7552205c-101e-3f95-24c1-ceecf312821e")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 237.49 134.62) (xy 234.95 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5fe304e-65aa-feb3-1e4f-c3aa4620830d")
+	)
+	(label "DIO5_BNC"
+		(at 234.95 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "493a6a9e-556c-87c8-3130-17b07ab5dcde")
+	)
+	(wire
+		(pts
+			(xy 245.11 142.24) (xy 245.11 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede0c6fd-cd4e-0cbd-5d1e-8b9bffa59709")
+	)
+	(label "GND"
+		(at 245.11 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3fd9969-56dd-28a5-9bcb-d5474b1f9e23")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_02x13")
+		(at 44.45 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "aacf4cc6-51c7-791c-bba2-51d64249b7e8")
+		(property "Reference" "J2"
+			(at 44.45 173.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "E2"
+			(at 44.45 218.32000000000002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x13_P2.54mm_Vertical"
+			(at 44.45 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mates RP E2 (power, analog, serial, CLK). 8.5 mm 2x13 socket on the bottom side"
+			(at 44.45 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C64320"
+			(at 44.45 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2.54-2*13PFemale"
+			(at 44.45 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 44.45 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5acec0a-1d18-a4e9-dfef-0d6682a6d2cc")
+		)
+		(pin "2"
+			(uuid "278ac054-96a4-1dfc-0d27-fbae8ad12e9c")
+		)
+		(pin "3"
+			(uuid "b4f8178a-b9da-b619-dafc-e48b949664cc")
+		)
+		(pin "4"
+			(uuid "6c642ce2-7b04-713c-d207-dd1e72486f67")
+		)
+		(pin "5"
+			(uuid "d2cd69c7-3a9b-7499-415c-f83f131b2edb")
+		)
+		(pin "6"
+			(uuid "aca43604-33cd-01b8-2c85-651565776843")
+		)
+		(pin "7"
+			(uuid "3beda2ba-f6a0-64e2-1db9-4ec982dd5447")
+		)
+		(pin "8"
+			(uuid "f14a9b11-b7ad-42cf-02de-4eaf9d3d39ae")
+		)
+		(pin "9"
+			(uuid "942a6835-2d72-2422-96fc-73cfcec7b10a")
+		)
+		(pin "10"
+			(uuid "ea73b0e3-f964-2801-eb5c-8ecd8a8fc17e")
+		)
+		(pin "11"
+			(uuid "02ab5f85-8d0e-275d-0b2a-c97ba0fa2d5e")
+		)
+		(pin "12"
+			(uuid "4fbd66e2-a001-629c-b4fc-5642040d98a1")
+		)
+		(pin "13"
+			(uuid "811ab001-ad3e-5e30-9ac6-834ad2fe68bd")
+		)
+		(pin "14"
+			(uuid "2c7d8d53-112a-5207-7492-2a889f2776f1")
+		)
+		(pin "15"
+			(uuid "d83dddf1-a927-606f-a353-e04a41bcb967")
+		)
+		(pin "16"
+			(uuid "1b598b8b-f9f0-c88f-552d-ebf7d1dad09a")
+		)
+		(pin "17"
+			(uuid "f02731d8-57b9-c6fd-476d-ed7ab875bc9a")
+		)
+		(pin "18"
+			(uuid "1ecb35fc-e329-3357-2c18-bf9570938f0a")
+		)
+		(pin "19"
+			(uuid "f57a904a-8114-8ee5-2312-84f29b33f506")
+		)
+		(pin "20"
+			(uuid "95e0d161-af74-4bc0-450a-e73f3597eb41")
+		)
+		(pin "21"
+			(uuid "019ccb0c-7434-28d4-8d1e-2631d58a45e1")
+		)
+		(pin "22"
+			(uuid "f417b00f-7e60-d40a-e68e-d49b967d1e21")
+		)
+		(pin "23"
+			(uuid "9ee3ac8b-e2e5-0ad9-4f95-36f6f8d30847")
+		)
+		(pin "24"
+			(uuid "46fa7dae-852f-5c8c-0dae-66765d6e17b5")
+		)
+		(pin "25"
+			(uuid "4d1c72ac-c3a7-e073-06b9-ad8a4e0ed4a0")
+		)
+		(pin "26"
+			(uuid "2d8ead17-6d5f-592c-132d-da1bf41a8521")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 39.37 180.34) (xy 36.83 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc8c7c4-f82d-c28c-9e44-eb8997d5654b")
+	)
+	(label "+5V"
+		(at 36.83 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e2d7d82-c4b6-3e98-de2c-57e8d7bf383c")
+	)
+	(wire
+		(pts
+			(xy 49.53 180.34) (xy 52.07 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425d2cb8-7f76-35cf-08b8-ae24ac9d7417")
+	)
+	(label "-5V"
+		(at 52.07 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50470fd6-089d-3409-401f-eca36a35b95b")
+	)
+	(wire
+		(pts
+			(xy 39.37 182.88) (xy 36.83 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e5be2f-79cc-014d-a0c7-f75dcbb1f8ae")
+	)
+	(label "SPI_MOSI"
+		(at 36.83 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c3fdcd1-09f6-248b-f978-74b60b16d58e")
+	)
+	(wire
+		(pts
+			(xy 49.53 182.88) (xy 52.07 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f96666-f1b7-d7f4-2a8d-1c67d2c1fb35")
+	)
+	(label "SPI_MISO"
+		(at 52.07 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "440aef0b-8d3e-d95f-cefd-e764ca580930")
+	)
+	(wire
+		(pts
+			(xy 39.37 185.42) (xy 36.83 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3979bbd-4216-f1af-3ae2-722dcaf609c5")
+	)
+	(label "SPI_SCK"
+		(at 36.83 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94eb234b-2c4a-408f-31b7-d9361680cc81")
+	)
+	(wire
+		(pts
+			(xy 49.53 185.42) (xy 52.07 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a518816-6cc1-675c-bb21-70dbe7315eca")
+	)
+	(label "SPI_CS"
+		(at 52.07 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c9cc35c-2db5-a950-6746-3b865c5e50a8")
+	)
+	(wire
+		(pts
+			(xy 39.37 187.96) (xy 36.83 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21ca5a8e-5f16-ad37-c3d6-e6293187f8b3")
+	)
+	(label "UART_TX"
+		(at 36.83 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f317a091-df0f-657b-d0e3-6d7a15dc07e9")
+	)
+	(wire
+		(pts
+			(xy 49.53 187.96) (xy 52.07 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe79337-395e-aceb-23fd-aa78b3b007b8")
+	)
+	(label "UART_RX"
+		(at 52.07 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f27c37c0-b2ac-23ba-b089-66f5d09b28a5")
+	)
+	(wire
+		(pts
+			(xy 39.37 190.5) (xy 36.83 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f766e386-cf51-43de-6128-67e9570098b3")
+	)
+	(label "I2C_SCL"
+		(at 36.83 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a87bbf0-566c-5fb6-5118-14f98c96978c")
+	)
+	(wire
+		(pts
+			(xy 49.53 190.5) (xy 52.07 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6777cb25-f317-d815-37a3-4de943264894")
+	)
+	(label "I2C_SDA"
+		(at 52.07 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5260d0f4-c3be-baef-cab7-5e02a04d936f")
+	)
+	(wire
+		(pts
+			(xy 39.37 193.04) (xy 36.83 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "559801ee-164c-bcd6-3e97-1ca5210d75a3")
+	)
+	(label "AIN_CM"
+		(at 36.83 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bdcdebc0-f038-3f11-7275-094601ad99c5")
+	)
+	(wire
+		(pts
+			(xy 49.53 193.04) (xy 52.07 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "127184c7-c4da-705a-e3bb-d6b6364b5645")
+	)
+	(label "GND"
+		(at 52.07 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf93b5ec-d216-91c4-5675-1a0f7ed353c1")
+	)
+	(wire
+		(pts
+			(xy 39.37 195.58) (xy 36.83 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5fae143-88bc-0888-c921-3ec0663f085f")
+	)
+	(label "AI0"
+		(at 36.83 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f0c010f-5d85-3e97-796f-d5a1b108adb1")
+	)
+	(wire
+		(pts
+			(xy 49.53 195.58) (xy 52.07 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bbf1081-8996-131a-d70d-f745dfcb356d")
+	)
+	(label "AI1"
+		(at 52.07 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b4c180b-4a4a-006a-c501-36df03af6407")
+	)
+	(wire
+		(pts
+			(xy 39.37 198.12) (xy 36.83 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce5a12c-4c9f-c3b9-4570-62bb010acb1c")
+	)
+	(label "AI2"
+		(at 36.83 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7b27c481-1b76-4898-f730-94426f52c433")
+	)
+	(wire
+		(pts
+			(xy 49.53 198.12) (xy 52.07 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1428760a-13c9-11e4-abd0-12ffefaea66c")
+	)
+	(label "AI3"
+		(at 52.07 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7eac1f2d-4fe6-2727-3ed3-2fb4873d4307")
+	)
+	(wire
+		(pts
+			(xy 39.37 200.66) (xy 36.83 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af4c19f4-4f6c-97e2-d85b-838ccf2d0d35")
+	)
+	(label "AO0"
+		(at 36.83 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "71f01048-d700-e05f-209f-d85f29fa90d0")
+	)
+	(wire
+		(pts
+			(xy 49.53 200.66) (xy 52.07 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f80470df-9a6d-16f5-ee0f-9329ea444c4e")
+	)
+	(label "AO1"
+		(at 52.07 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e970edf-5805-19f2-d489-009be5abc339")
+	)
+	(wire
+		(pts
+			(xy 39.37 203.2) (xy 36.83 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6109b94a-6f8e-3b81-b39c-dc587c22068b")
+	)
+	(label "AO2"
+		(at 36.83 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "21382285-3962-f2d1-f6b7-6aff8de8ad2e")
+	)
+	(wire
+		(pts
+			(xy 49.53 203.2) (xy 52.07 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91bc0315-f03a-1248-1fb0-e9475380beef")
+	)
+	(label "AO3"
+		(at 52.07 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc3351de-8be0-23be-0cc5-081aca4d2811")
+	)
+	(wire
+		(pts
+			(xy 39.37 205.74) (xy 36.83 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c6e584-7f9e-3509-09ff-6f08a65606aa")
+	)
+	(label "CLK_SEL"
+		(at 36.83 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ab4a7ee4-4452-e1a9-9d1a-d0a7d8a37cdf")
+	)
+	(wire
+		(pts
+			(xy 49.53 205.74) (xy 52.07 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b04a7df-e157-9dd2-facb-9434cefe5d80")
+	)
+	(label "GND"
+		(at 52.07 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "908a49cd-2edd-eb66-5018-fd4ac44bf873")
+	)
+	(wire
+		(pts
+			(xy 39.37 208.28) (xy 36.83 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12d78291-3a1a-c20c-ac15-5e69230224d4")
+	)
+	(label "CLK_P"
+		(at 36.83 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e33a75f4-f6a1-9e84-14dd-36eba61af98d")
+	)
+	(wire
+		(pts
+			(xy 49.53 208.28) (xy 52.07 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6644363-2465-e642-bdb0-cc66bcbc5d6d")
+	)
+	(label "CLK_N"
+		(at 52.07 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfebee4a-f416-692a-c056-64fbce7121eb")
+	)
+	(wire
+		(pts
+			(xy 39.37 210.82) (xy 36.83 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641fdb49-6516-f15a-fe7b-660fa1e0eda0")
+	)
+	(label "GND"
+		(at 36.83 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94b2782e-8577-40ab-caa3-8eedb4e99d0f")
+	)
+	(wire
+		(pts
+			(xy 49.53 210.82) (xy 52.07 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f020c5c-2164-985c-91e6-ba757fb88167")
+	)
+	(label "GND"
+		(at 52.07 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "823ddc41-3b9d-66f3-4101-95b6c8a1b6ea")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_02x13")
+		(at 96.52 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced no)
+		(uuid "0493d4c4-c89f-97c9-31ec-767b3450a488")
+		(property "Reference" "J4"
+			(at 96.52 173.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "E2 pass-through"
+			(at 96.52 218.32000000000002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x13_P2.54mm_Vertical"
+			(at 96.52 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpopulated 1:1 copy of E2; pins 23/24 not connected (clock pair stays stub-free)"
+			(at 96.52 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 96.52 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 96.52 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "DNP"
+			(at 96.52 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64fdd151-7516-e0b4-2c97-74de94598b7e")
+		)
+		(pin "2"
+			(uuid "b0805231-3655-ab9f-9732-2f732fd61f44")
+		)
+		(pin "3"
+			(uuid "26667ac3-f7e4-7070-37eb-9300134879d1")
+		)
+		(pin "4"
+			(uuid "6c760071-4806-8484-e1bf-acd02011d3fe")
+		)
+		(pin "5"
+			(uuid "9b89f41e-d623-8a0b-ac2e-b504237695d0")
+		)
+		(pin "6"
+			(uuid "edd69835-076f-2f67-9881-df3d48e4b161")
+		)
+		(pin "7"
+			(uuid "69a642cd-4555-e6c6-1b31-eec9749b85c7")
+		)
+		(pin "8"
+			(uuid "6f18a591-e584-94fa-18ed-c48a187831cc")
+		)
+		(pin "9"
+			(uuid "61b5087f-ed61-41ff-231b-72eea4d8f153")
+		)
+		(pin "10"
+			(uuid "c5ffcddc-3da8-e01a-41a2-4142dabff96f")
+		)
+		(pin "11"
+			(uuid "c54b54c9-774a-6a8a-5a81-afbbafa353ab")
+		)
+		(pin "12"
+			(uuid "e6bd9318-e5d7-4809-bb8a-8523e6957095")
+		)
+		(pin "13"
+			(uuid "391290ff-ae87-e74b-b067-cf0fca53c67c")
+		)
+		(pin "14"
+			(uuid "70bb9229-29fd-ed2b-12b9-814b86a3ae60")
+		)
+		(pin "15"
+			(uuid "d06eec30-c5b3-9cb7-4ab7-0989e8c0bba0")
+		)
+		(pin "16"
+			(uuid "81dd5364-4e3f-19c0-0ba4-7bb1f6e474b3")
+		)
+		(pin "17"
+			(uuid "5825f1a6-a13f-d574-9588-023d5b04ea0c")
+		)
+		(pin "18"
+			(uuid "7deb6d57-d485-ac10-f5cd-9f21ae78fbc4")
+		)
+		(pin "19"
+			(uuid "6e93939b-6e48-67d7-29b8-9bd963294329")
+		)
+		(pin "20"
+			(uuid "064ed364-0504-07ec-b7fe-abdfdb9e3f44")
+		)
+		(pin "21"
+			(uuid "99b10be2-48d3-7a17-7c4d-1142fa58ad27")
+		)
+		(pin "22"
+			(uuid "c69acc5e-febd-5c70-f23b-37a9857d3ccf")
+		)
+		(pin "23"
+			(uuid "c71d6661-ae96-7404-ec2c-fc8bc7d91dab")
+		)
+		(pin "24"
+			(uuid "8eba878c-41f5-6ff1-887d-b670680d0284")
+		)
+		(pin "25"
+			(uuid "137d644a-6367-953e-b5ec-057332fa44c3")
+		)
+		(pin "26"
+			(uuid "03b428f0-5610-72d0-111c-fed3e4203824")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 91.44 180.34) (xy 88.9 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c434a6ad-70d6-0da0-5023-b4e94b55e613")
+	)
+	(label "+5V"
+		(at 88.9 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76030038-b674-e980-4ae7-35d69aa37fb9")
+	)
+	(wire
+		(pts
+			(xy 101.6 180.34) (xy 104.14 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fec8b7d9-db9e-5a3e-9564-5d36a19bcc40")
+	)
+	(label "-5V"
+		(at 104.14 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c973c117-2505-fcd0-d569-84362e4f2892")
+	)
+	(wire
+		(pts
+			(xy 91.44 182.88) (xy 88.9 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b2c5ab7-3482-211d-17e7-8cabf966cdd0")
+	)
+	(label "SPI_MOSI"
+		(at 88.9 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d424449-1f0e-5720-4304-037ece3087bb")
+	)
+	(wire
+		(pts
+			(xy 101.6 182.88) (xy 104.14 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc22683-2e6c-6c5c-4c1b-8f53125f90e0")
+	)
+	(label "SPI_MISO"
+		(at 104.14 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6965ad0f-3df0-f334-bff7-bd7fc9ff39a2")
+	)
+	(wire
+		(pts
+			(xy 91.44 185.42) (xy 88.9 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af8bc84-1365-c509-24a0-d7cc702acc4b")
+	)
+	(label "SPI_SCK"
+		(at 88.9 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5729c27-deb1-d975-cf2c-014ceedc1155")
+	)
+	(wire
+		(pts
+			(xy 101.6 185.42) (xy 104.14 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75a7edb-829a-7ce5-e037-37a90dc90e3d")
+	)
+	(label "SPI_CS"
+		(at 104.14 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53bf37ef-8f8d-1224-8250-ac7f2765bbf8")
+	)
+	(wire
+		(pts
+			(xy 91.44 187.96) (xy 88.9 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2017e152-6228-b381-4733-e2ac1faff043")
+	)
+	(label "UART_TX"
+		(at 88.9 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3c47c2a-5c7b-b01e-521d-6aeb41f6b64f")
+	)
+	(wire
+		(pts
+			(xy 101.6 187.96) (xy 104.14 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a37fd1c-f79e-842b-f745-0fb35399ca8c")
+	)
+	(label "UART_RX"
+		(at 104.14 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eba8394b-4a2e-2151-f757-7bac75bb30e6")
+	)
+	(wire
+		(pts
+			(xy 91.44 190.5) (xy 88.9 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c3ca533-66e6-5e01-7dc7-2fc484054f41")
+	)
+	(label "I2C_SCL"
+		(at 88.9 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e8aeb249-f356-30a3-4c96-d0eca998fb78")
+	)
+	(wire
+		(pts
+			(xy 101.6 190.5) (xy 104.14 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a8904c8-cc9e-a365-a024-0cfa54346645")
+	)
+	(label "I2C_SDA"
+		(at 104.14 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "290770bf-749a-3963-f14b-8368881d6988")
+	)
+	(wire
+		(pts
+			(xy 91.44 193.04) (xy 88.9 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7c92df2-301c-c4bd-d08e-32db9d303d71")
+	)
+	(label "AIN_CM"
+		(at 88.9 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b1e2cc6-0265-4910-a4d0-715a37ca7349")
+	)
+	(wire
+		(pts
+			(xy 101.6 193.04) (xy 104.14 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5794263a-a594-be4b-4a39-5723a9f5db7e")
+	)
+	(label "GND"
+		(at 104.14 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9d1a98d-f087-7540-fabb-d00afd7731db")
+	)
+	(wire
+		(pts
+			(xy 91.44 195.58) (xy 88.9 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54d91abb-29f7-7524-9935-ab91670cd78a")
+	)
+	(label "AI0"
+		(at 88.9 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec431efd-7d33-168b-938a-4a3392df757c")
+	)
+	(wire
+		(pts
+			(xy 101.6 195.58) (xy 104.14 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b17254-4c93-4548-9504-739b196182df")
+	)
+	(label "AI1"
+		(at 104.14 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1dce10e-c92b-2ed9-9525-0071b8656344")
+	)
+	(wire
+		(pts
+			(xy 91.44 198.12) (xy 88.9 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34dc404d-b121-de07-ac1a-d594675b8f96")
+	)
+	(label "AI2"
+		(at 88.9 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3af999ae-13c6-3b64-76c9-ba504238ef18")
+	)
+	(wire
+		(pts
+			(xy 101.6 198.12) (xy 104.14 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008d2b77-7b51-1f69-2390-75e833093133")
+	)
+	(label "AI3"
+		(at 104.14 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30e3c5df-fa0e-b76f-21a7-5741cd325db6")
+	)
+	(wire
+		(pts
+			(xy 91.44 200.66) (xy 88.9 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab552398-0c41-69dd-2e17-47b514ac1118")
+	)
+	(label "AO0"
+		(at 88.9 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "53920e69-aab5-ba23-2cb1-6b0894676ffc")
+	)
+	(wire
+		(pts
+			(xy 101.6 200.66) (xy 104.14 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d512cbac-6622-086a-ee75-013b06c5d33d")
+	)
+	(label "AO1"
+		(at 104.14 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a80220e-ee1f-0157-24cd-4ab81ca55191")
+	)
+	(wire
+		(pts
+			(xy 91.44 203.2) (xy 88.9 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0436d0f-877d-21dc-dad0-40680bfd7e35")
+	)
+	(label "AO2"
+		(at 88.9 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e57fd63-9361-1b33-f37f-288953626eae")
+	)
+	(wire
+		(pts
+			(xy 101.6 203.2) (xy 104.14 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d83441e-28d7-99f3-8bb2-a9866531baaa")
+	)
+	(label "AO3"
+		(at 104.14 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "203b78f4-446e-41b5-ac4b-e3fdd27f9455")
+	)
+	(wire
+		(pts
+			(xy 91.44 205.74) (xy 88.9 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55f874c1-ab49-c815-9b42-a090ebfa4f82")
+	)
+	(label "CLK_SEL"
+		(at 88.9 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3289749-48bd-bec8-6d7a-38296ef8fb2c")
+	)
+	(wire
+		(pts
+			(xy 101.6 205.74) (xy 104.14 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ad4ae41-c49f-ddfd-771c-b97228d3add9")
+	)
+	(label "GND"
+		(at 104.14 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b819ab8-9947-918b-4ca9-61394d38b0c2")
+	)
+	(no_connect
+		(at 91.44 208.28)
+		(uuid "e089e66a-d7fa-5d9d-51be-167e0f0f2b05")
+	)
+	(no_connect
+		(at 101.6 208.28)
+		(uuid "2c8164d9-b7b9-e256-b4a2-ec463afdf4d6")
+	)
+	(wire
+		(pts
+			(xy 91.44 210.82) (xy 88.9 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b33a6551-9a1a-2620-54d0-ff035fef7891")
+	)
+	(label "GND"
+		(at 88.9 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b417fdd-94c2-75f4-eff0-93991e791074")
+	)
+	(wire
+		(pts
+			(xy 101.6 210.82) (xy 104.14 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4722492-4b90-e104-b265-73102b807829")
+	)
+	(label "GND"
+		(at 104.14 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91cd9d56-8b11-b039-fd8f-d23aa8b2e77b")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_01x02")
+		(at 148.59 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b16b39de-5571-4989-ad58-fe5454ee25a6")
+		(property "Reference" "J12"
+			(at 148.59 187.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CLK_SEL"
+			(at 148.59 204.35000000000002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 148.59 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper fitted = external clock (CLK_SEL low); open = RP internal XO"
+			(at 148.59 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C492401"
+			(at 148.59 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PZ254V-11-02P"
+			(at 148.59 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 148.59 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "161fef22-fbe3-1b31-15db-5064b372c416")
+		)
+		(pin "2"
+			(uuid "7067372e-3325-8f4c-70a3-2260ae71457b")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 143.51 194.31) (xy 140.97 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3326b05-cf62-0dfa-6fd8-1710e1f54a4f")
+	)
+	(label "CLK_SEL"
+		(at 140.97 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d7f39b63-0deb-695f-056e-928e0c72b090")
+	)
+	(wire
+		(pts
+			(xy 143.51 196.85) (xy 140.97 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656219a0-9eff-35b5-1c78-5a2daf208fae")
+	)
+	(label "GND"
+		(at 140.97 196.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a5e0c6b-5596-0e69-0e18-1c83a2a59464")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_01x02")
+		(at 200.66 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "43568a6e-f52a-163c-bbd1-7d3956b553bb")
+		(property "Reference" "J13"
+			(at 200.66 187.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FAN 5V"
+			(at 200.66 204.35000000000002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 200.66 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5 V fan from E2 +5 V (RP allows < 0.5 A total on E2 +5 V)"
+			(at 200.66 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C131337"
+			(at 200.66 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-PH-K-S(LF)(SN)"
+			(at 200.66 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 200.66 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d2c5776-54c6-b36b-3403-1d35ad1752cd")
+		)
+		(pin "2"
+			(uuid "de4bd49b-595e-f063-d970-16355c40fcf9")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195.58 194.31) (xy 193.04 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "994cfe41-1e4c-0cca-4f65-e23a3f57960d")
+	)
+	(label "+5V"
+		(at 193.04 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "150b23c6-689d-37be-4080-fea2dee2aaeb")
+	)
+	(wire
+		(pts
+			(xy 195.58 196.85) (xy 193.04 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "089e9c91-77ee-4d66-e6e1-d0eb7a457e94")
+	)
+	(label "GND"
+		(at 193.04 196.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c664d3f-2229-6596-ee3b-32f0e5db8e75")
+	)
+	(symbol
+		(lib_id "RPBNC:MountingHole")
+		(at 252.73 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b85edb01-f1c7-6eb1-2c5e-edf0d9e0b91e")
+		(property "Reference" "H1"
+			(at 255.73 194.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 255.73 197.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 252.73 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red Pitaya M3 standoff (NPTH)"
+			(at 252.73 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 252.73 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 252.73 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "DNP"
+			(at 252.73 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPBNC:MountingHole")
+		(at 304.8 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c172ca45-b118-af19-7345-440fd25eb454")
+		(property "Reference" "H2"
+			(at 307.8 194.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 307.8 197.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 304.8 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red Pitaya M3 standoff (NPTH)"
+			(at 304.8 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 304.8 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 304.8 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "DNP"
+			(at 304.8 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPBNC:MountingHole")
+		(at 356.87 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "1e090519-a3d8-78db-bb9c-fdf8f5010ebe")
+		(property "Reference" "H3"
+			(at 359.87 194.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 359.87 197.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 356.87 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red Pitaya M3 standoff (NPTH)"
+			(at 356.87 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 356.87 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 356.87 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "DNP"
+			(at 356.87 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPBNC:MountingHole")
+		(at 408.94 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "6d7b4432-d476-bee3-3695-6b3b55a5e12e")
+		(property "Reference" "H4"
+			(at 411.94 194.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 411.94 197.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 408.94 210.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 408.94 212.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red Pitaya M3 standoff (NPTH)"
+			(at 408.94 214.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 408.94 216.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 408.94 218.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "DNP"
+			(at 408.94 220.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_Coax")
+		(at 44.45 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "92596894-1761-9fe6-7312-5dc23989c341")
+		(property "Reference" "J5"
+			(at 44.45 251.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10MHz IN"
+			(at 44.45 280.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RPBNC:BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal"
+			(at 44.45 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 MHz sine reference in, 50 ohm. -10 to +10 dBm (0.2 to 2 Vpp)"
+			(at 44.45 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41416668"
+			(at 44.45 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BNC-KYWE-295-W4-N"
+			(at 44.45 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 44.45 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a7e23b4-fcf8-b10c-0628-7e1edcfbc9cf")
+		)
+		(pin "2"
+			(uuid "14829e16-6901-b469-e08b-3cd05566cd49")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 36.83 265.43) (xy 34.29 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c02940a2-5c4b-bf1b-0ac8-a552b718eadb")
+	)
+	(label "REF_IN"
+		(at 34.29 265.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a5f688f-0908-8640-d57a-b3d0aacf8b58")
+	)
+	(wire
+		(pts
+			(xy 44.45 273.05) (xy 44.45 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3ec2a8-f383-5f4b-075d-9c7294f71214")
+	)
+	(label "GND"
+		(at 44.45 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55951658-cc71-56fb-9d05-dcd4f78dd192")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 88.9 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "653ef0c0-64dd-4c7a-0efa-f801f6c6923b")
+		(property "Reference" "R1"
+			(at 91.7 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 91.7 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 88.9 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50 ohm input termination (DC1765A R7)"
+			(at 88.9 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23185"
+			(at 88.9 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF499JT5E"
+			(at 88.9 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 88.9 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c0b32a6-4e8a-0ae9-0f08-215cfd72d5a1")
+		)
+		(pin "2"
+			(uuid "a7a8cddc-b602-29bb-793c-568e0f99b6fd")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 261.62) (xy 88.9 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec9205a-55d9-889b-8b3f-1242f93c970c")
+	)
+	(label "REF_IN"
+		(at 88.9 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1039aa06-817a-ea27-4212-04570e0e4b56")
+	)
+	(wire
+		(pts
+			(xy 88.9 269.24) (xy 88.9 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac74fabb-5d4a-eb66-8c14-5e9d12a705ac")
+	)
+	(label "GND"
+		(at 88.9 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36ddf09a-471f-c13e-37c7-7070d656c5c3")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 133.35 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b0a8d280-e9a3-5c64-1c37-2e379b315a83")
+		(property "Reference" "C1"
+			(at 136.15 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 136.15 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 133.35 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Input AC coupling (DC1765A C6)"
+			(at 133.35 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1589"
+			(at 133.35 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B103KB8NNNC"
+			(at 133.35 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 133.35 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bbe1f9d-bce7-f594-1311-a1c5d547abe3")
+		)
+		(pin "2"
+			(uuid "81ad0e9e-f948-c5f7-2d81-664c9049feb1")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 133.35 261.62) (xy 133.35 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "040dfe26-e2a2-eeb9-98f1-c99557eaf993")
+	)
+	(label "REF_IN"
+		(at 133.35 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "343a7110-bd39-f929-fadc-c51573801763")
+	)
+	(wire
+		(pts
+			(xy 133.35 269.24) (xy 133.35 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875c8a48-2ef6-46fb-2433-e5ec8dda41b0")
+	)
+	(label "IN_P"
+		(at 133.35 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fcd5e73-95be-abc3-c3be-fdf1fa64cead")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 176.53 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "539e193e-2cbd-5ddc-2177-7a474ffe709b")
+		(property "Reference" "C2"
+			(at 179.33 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 179.33 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 176.53 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IN- AC coupling (DC1765A C8)"
+			(at 176.53 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1589"
+			(at 176.53 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B103KB8NNNC"
+			(at 176.53 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 176.53 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5733470d-e970-6a6e-fa14-53ad8a31f342")
+		)
+		(pin "2"
+			(uuid "53cf1ca6-0392-4a14-f80f-c638e2c9639f")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 176.53 261.62) (xy 176.53 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "714a56f1-3085-153b-d28e-d99dff865fac")
+	)
+	(label "IN_N"
+		(at 176.53 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16931b48-bf39-996b-bb7d-0dc5d5fead9a")
+	)
+	(wire
+		(pts
+			(xy 176.53 269.24) (xy 176.53 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e71fe683-c84c-1bea-6065-b83c3b2752a0")
+	)
+	(label "IN_N_T"
+		(at 176.53 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7fc4a70-957c-2917-822e-1538812407e2")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 220.98 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7a04da02-4675-0113-ef75-09803805d0ed")
+		(property "Reference" "R2"
+			(at 223.78 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 223.78 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 220.98 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IN- matched 50 ohm to GND (DC1765A R15)"
+			(at 220.98 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23185"
+			(at 220.98 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF499JT5E"
+			(at 220.98 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 220.98 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26dae401-59bd-0ea4-67e0-89e5d3bb75d2")
+		)
+		(pin "2"
+			(uuid "585739c6-c1e7-f067-f818-dd2f4e5f30d2")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 220.98 261.62) (xy 220.98 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7093979-d1b3-ece2-153f-f9e8224ffcfb")
+	)
+	(label "IN_N_T"
+		(at 220.98 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cda5af89-6860-059f-577e-85c4ef411f64")
+	)
+	(wire
+		(pts
+			(xy 220.98 269.24) (xy 220.98 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac230c13-9409-3bc5-1d01-6aaf5ffd8097")
+	)
+	(label "GND"
+		(at 220.98 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3127b7b1-50b8-7b9b-e1d1-794d331dc277")
+	)
+	(symbol
+		(lib_id "RPBNC:LTC6957-2")
+		(at 265.43 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "781220c2-a05d-c139-72fe-2b737f73fce0")
+		(property "Reference" "U1"
+			(at 265.43 247.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LTC6957-2"
+			(at 265.43 284.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:MSOP-12_3x4.039mm_P0.65mm"
+			(at 265.43 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sine to LVDS buffer. SD1 tied low (OUT1 on)"
+			(at 265.43 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C689886"
+			(at 265.43 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTC6957IMS-2#TRPBF"
+			(at 265.43 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 265.43 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "6a1eef43-87e3-e86a-efab-61ab2c058409")
+		)
+		(pin "4"
+			(uuid "2d7f0181-ac75-7694-8dd7-8964b624e2fc")
+		)
+		(pin "1"
+			(uuid "3a23ad96-c188-2ef9-6320-d3a38ea33ab1")
+		)
+		(pin "6"
+			(uuid "500832cc-ab9f-152c-47e9-2f1e9e93686c")
+		)
+		(pin "12"
+			(uuid "278d0a63-056c-6627-5b18-0136fc8f570f")
+		)
+		(pin "7"
+			(uuid "d44128db-a6eb-1e91-c57b-ecd6750095c9")
+		)
+		(pin "11"
+			(uuid "c52b0493-0f9d-ba22-5f24-1f546cce9d9e")
+		)
+		(pin "10"
+			(uuid "9fd067bc-089d-29df-0221-21c0efec89a5")
+		)
+		(pin "8"
+			(uuid "e1edf83e-414f-d73d-32bd-5e33c9c3984b")
+		)
+		(pin "9"
+			(uuid "06864e73-4e1e-b0df-4af7-3c8bac1abb70")
+		)
+		(pin "2"
+			(uuid "88e6c2ff-1b2a-79a2-8824-f00ff04a6e22")
+		)
+		(pin "5"
+			(uuid "f467abed-ca7d-4a39-fdf8-b3f82ac99ec0")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 252.73 259.08) (xy 250.19 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97339492-8f40-3b96-050f-1668ff719385")
+	)
+	(label "IN_P"
+		(at 250.19 259.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "abc27070-e14a-3d70-0bdf-ec8532140bbb")
+	)
+	(wire
+		(pts
+			(xy 252.73 261.62) (xy 250.19 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48346d69-c37a-af9c-dd8c-8a9b425b6dd4")
+	)
+	(label "IN_N"
+		(at 250.19 261.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "091ecf01-cae2-0758-fbc5-cd6f221dba77")
+	)
+	(wire
+		(pts
+			(xy 252.73 264.16) (xy 250.19 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "493b1d5e-3534-4b95-0124-657f32cd0a9c")
+	)
+	(label "FILTA"
+		(at 250.19 264.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5fe2e9e-d1d7-ed97-f3b7-71cca53b8387")
+	)
+	(wire
+		(pts
+			(xy 252.73 266.7) (xy 250.19 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7768523-68a6-a866-6511-1bc85802c1fb")
+	)
+	(label "FILTB"
+		(at 250.19 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c01451cf-71cc-b877-847a-d1a608e0b033")
+	)
+	(wire
+		(pts
+			(xy 252.73 269.24) (xy 250.19 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87676770-47e3-f7ea-43f7-33ffc1e60c6a")
+	)
+	(label "GND"
+		(at 250.19 269.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cc782a74-c77a-33cd-9eec-71854c3a9619")
+	)
+	(wire
+		(pts
+			(xy 252.73 271.78) (xy 250.19 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5271e494-0ac1-eabf-df28-7884a8e2c8c8")
+	)
+	(label "SD2"
+		(at 250.19 271.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9dc701ec-5bf4-aaf2-aeea-f831d4a2da03")
+	)
+	(wire
+		(pts
+			(xy 278.13 259.08) (xy 280.67 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52506024-4f3e-05ae-e77a-108c4e26c402")
+	)
+	(label "OUT1_P"
+		(at 280.67 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f27e9b3d-54fb-e5a0-f952-a5183b38cb15")
+	)
+	(wire
+		(pts
+			(xy 278.13 261.62) (xy 280.67 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8fbdee7-afdc-9223-5124-6f85d76e9813")
+	)
+	(label "OUT1_N"
+		(at 280.67 261.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dad88025-57ca-3aba-89bb-9105ec3b8c52")
+	)
+	(no_connect
+		(at 278.13 264.16)
+		(uuid "4cf50515-81df-442d-8479-d527db3a4e66")
+	)
+	(no_connect
+		(at 278.13 266.7)
+		(uuid "02b1679d-5ed8-5ae1-9bef-3a5eb89ed512")
+	)
+	(wire
+		(pts
+			(xy 265.43 254.0) (xy 265.43 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b88abc-d36e-e5c0-6ff6-8faaa7a736cd")
+	)
+	(label "+3V3C"
+		(at 265.43 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e84571e-76e7-2867-ac19-d903bce8cc4d")
+	)
+	(wire
+		(pts
+			(xy 265.43 276.86) (xy 265.43 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc6d9893-20a0-5507-7064-84065adba86e")
+	)
+	(label "GND"
+		(at 265.43 279.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb2bcde4-ae74-c270-a143-831b024385b8")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 308.61 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "d8eb84c3-6ee9-e52f-0a36-1298bfd3a2ba")
+		(property "Reference" "R3"
+			(at 311.41 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 311.41 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 308.61 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC1765A-B Z1"
+			(at 308.61 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 308.61 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 308.61 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 308.61 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0cae1d56-8aac-a248-ee3d-8c4bcf71aea5")
+		)
+		(pin "2"
+			(uuid "0ef6046d-080c-0d06-4da6-d4cef2a8fe2d")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 308.61 261.62) (xy 308.61 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f7aa95-ccf6-b6ef-7079-ea475f4917b3")
+	)
+	(label "OUT1_P"
+		(at 308.61 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e7d752a-78e7-a5ba-fef5-7045ef3f90fd")
+	)
+	(wire
+		(pts
+			(xy 308.61 269.24) (xy 308.61 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf0ae8f6-bcae-721a-03ea-1c6051cdd8c6")
+	)
+	(label "CLK_P"
+		(at 308.61 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f66980a-1f2d-9897-88f0-ee25cd688a02")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 353.06 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "d0f34679-2908-f9c9-5f58-77787b7de825")
+		(property "Reference" "R4"
+			(at 355.86 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 355.86 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 353.06 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC1765A-B Z2"
+			(at 353.06 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 353.06 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 353.06 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 353.06 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c9e0710-24d1-5b50-7a45-cfbb715330bb")
+		)
+		(pin "2"
+			(uuid "6409d494-8841-dd65-a318-ef39e3d46ce1")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 353.06 261.62) (xy 353.06 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9648a2b5-aaa8-068c-8b26-756ca2d99165")
+	)
+	(label "OUT1_N"
+		(at 353.06 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "875b429f-4f3b-eb40-a2bc-13fbb0ee8f3e")
+	)
+	(wire
+		(pts
+			(xy 353.06 269.24) (xy 353.06 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7274937-9432-99c1-158e-cab46d76efd7")
+	)
+	(label "CLK_N"
+		(at 353.06 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e272498-1f81-bbf2-902e-af5e6f48f254")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 397.51 265.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a94f4941-2bb7-5c27-0057-bdaa6965e128")
+		(property "Reference" "R5"
+			(at 400.31 264.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 400.31 267.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 397.51 280.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 397.51 282.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LVDS termination (DC1765A-B R20). Remove if the LMK03318 100 ohm DIFFTERM is confirmed on"
+			(at 397.51 284.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 397.51 286.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 397.51 288.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 397.51 290.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51c2894b-72f6-66bc-1027-16ece98210a9")
+		)
+		(pin "2"
+			(uuid "3d1518cb-c33a-bdea-bcd1-d784a6b86ace")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 397.51 261.62) (xy 397.51 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25f449f2-9a36-6ab3-748e-b61bcbd65860")
+	)
+	(label "CLK_P"
+		(at 397.51 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf3a90c3-b327-1fc4-5eda-66f00c621121")
+	)
+	(wire
+		(pts
+			(xy 397.51 269.24) (xy 397.51 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62dd07d9-b035-a387-efc3-c06bab14f274")
+	)
+	(label "CLK_N"
+		(at 397.51 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33ef434b-62d0-5ca8-72d3-5bce4d94422f")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 44.45 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a8b7f149-648f-4e51-4f7d-61b993649b62")
+		(property "Reference" "R7"
+			(at 47.25 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 47.25 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 44.45 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SD2 high: OUT2 shut down (lift and tie SD2 low to enable it)"
+			(at 44.45 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 44.45 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF0000T5E"
+			(at 44.45 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 44.45 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87f8df42-5901-7af6-be66-3c81af03e636")
+		)
+		(pin "2"
+			(uuid "ec8017c8-dcab-fed6-35b1-cf36b8b7f6ce")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 44.45 316.23) (xy 44.45 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac83c80c-972c-d3b6-8831-6e46b820fce4")
+	)
+	(label "SD2"
+		(at 44.45 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4606db39-0216-d9e3-6f09-1fefdadac7cb")
+	)
+	(wire
+		(pts
+			(xy 44.45 323.85) (xy 44.45 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ebe38a6-21c5-bddb-5aa0-3a5370ae35ed")
+	)
+	(label "+3V3C"
+		(at 44.45 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d021488-d57d-78b4-2a3a-a247518528c4")
+	)
+	(symbol
+		(lib_id "RPBNC:Conn_02x03")
+		(at 88.9 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "77c69537-dd7d-841f-37df-2f6b08112466")
+		(property "Reference" "JP1"
+			(at 88.9 311.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FILT"
+			(at 88.9 330.08000000000004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
+			(at 88.9 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Row 1-3-5 FILTA, row 2-4-6 FILTB: shunt 1-3 / 2-4 = H, 3-5 / 4-6 = L. Ships H/H (50 MHz input bandwidth, for a 10 MHz sine)"
+			(at 88.9 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C65114"
+			(at 88.9 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2.54-2*3PPin"
+			(at 88.9 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 88.9 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d0d7f48-fe02-d10b-9c76-766912e99429")
+		)
+		(pin "2"
+			(uuid "8d5649a6-fd39-04aa-c123-03d77b809621")
+		)
+		(pin "3"
+			(uuid "49496ce3-18c4-323c-f8ac-1f6a7de2e0e4")
+		)
+		(pin "4"
+			(uuid "5561dcf4-98e2-9df1-c333-eb03a64810a0")
+		)
+		(pin "5"
+			(uuid "f06dcddc-e48f-0f16-d938-a742e027ad83")
+		)
+		(pin "6"
+			(uuid "c79a8be8-574c-2317-bd5c-41fc6ab62a52")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 83.82 317.5) (xy 81.28 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0836fdf-720d-3e38-3e95-4dd54b8178d5")
+	)
+	(label "+3V3C"
+		(at 81.28 317.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f6b314f8-406e-cd01-6f81-28ff2539f159")
+	)
+	(wire
+		(pts
+			(xy 93.98 317.5) (xy 96.52 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed440c5b-dad6-60c6-7aa5-01749e59f461")
+	)
+	(label "+3V3C"
+		(at 96.52 317.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "560b9dc3-525d-7a5d-160c-6b9403845cf9")
+	)
+	(wire
+		(pts
+			(xy 83.82 320.04) (xy 81.28 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08983bf9-f842-b9d9-2ad3-60f822557e69")
+	)
+	(label "FILTA"
+		(at 81.28 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef4004d7-4999-5d4d-acd5-9dd500177369")
+	)
+	(wire
+		(pts
+			(xy 93.98 320.04) (xy 96.52 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca281c7c-950a-535d-cc9a-32d22b5caf0c")
+	)
+	(label "FILTB"
+		(at 96.52 320.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c041dc64-2861-beb3-af54-bb43850a790f")
+	)
+	(wire
+		(pts
+			(xy 83.82 322.58) (xy 81.28 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3067302-b263-2e56-4f7c-81efe5d91cad")
+	)
+	(label "GND"
+		(at 81.28 322.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cf16067-6331-b318-d468-3916e4eee0b6")
+	)
+	(wire
+		(pts
+			(xy 93.98 322.58) (xy 96.52 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff834ce1-ff90-6fab-c9dd-68e8ea9a789a")
+	)
+	(label "GND"
+		(at 96.52 322.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4936b8a-f182-5629-6f92-0b47ce5720e0")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 133.35 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2af5489b-6eab-ba9c-2585-4484cfc87183")
+		(property "Reference" "R9"
+			(at 136.15 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330k"
+			(at 136.15 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 133.35 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FILTA defined low with the shunt removed (DC1765A R16-R19)"
+			(at 133.35 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23137"
+			(at 133.35 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3303T5E"
+			(at 133.35 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 133.35 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32d73301-a1f2-3295-bcdb-7ff3288a4979")
+		)
+		(pin "2"
+			(uuid "a29b8682-9b9e-8ff1-14fe-d2844c8f9280")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 133.35 316.23) (xy 133.35 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be5c7f89-1966-0ac2-2ff3-13285bdb3991")
+	)
+	(label "FILTA"
+		(at 133.35 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2353375-43da-84ac-8f83-bfc535cf4720")
+	)
+	(wire
+		(pts
+			(xy 133.35 323.85) (xy 133.35 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0edf53d2-7b5f-dde1-ffab-7d0060667d58")
+	)
+	(label "GND"
+		(at 133.35 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92578337-464d-cfa4-fbec-e413562cfe39")
+	)
+	(symbol
+		(lib_id "RPBNC:R")
+		(at 176.53 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7145d327-2e52-0cff-93b0-3a43f5e9669c")
+		(property "Reference" "R10"
+			(at 179.33 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330k"
+			(at 179.33 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 176.53 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FILTB defined low with the shunt removed"
+			(at 176.53 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23137"
+			(at 176.53 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3303T5E"
+			(at 176.53 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 176.53 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1890c46e-e8f7-a724-03a5-f001ac8035f1")
+		)
+		(pin "2"
+			(uuid "c34dcaf0-ed73-bd86-4b15-acc086547e12")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 176.53 316.23) (xy 176.53 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26e9eb8-c223-ced6-e8b6-462f144116a4")
+	)
+	(label "FILTB"
+		(at 176.53 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cdf0357-7576-258c-0ad7-b1c3910c9ae3")
+	)
+	(wire
+		(pts
+			(xy 176.53 323.85) (xy 176.53 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758124f8-a774-ce1c-33d9-7d888293efd4")
+	)
+	(label "GND"
+		(at 176.53 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a3d9c90-0dea-ac3e-bf2d-5a6293327f6b")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 220.98 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "0ea830aa-1d8a-0a99-f4f4-17392f233e06")
+		(property "Reference" "C3"
+			(at 223.78 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22u"
+			(at 223.78 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 220.98 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bulk (DC1765A C16, ceramic)"
+			(at 220.98 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 220.98 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 220.98 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 220.98 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc9cb3f9-6cb4-37dd-6703-86ab74520844")
+		)
+		(pin "2"
+			(uuid "4016d0c1-055f-0962-e462-6bbe1af4e956")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 220.98 316.23) (xy 220.98 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd3c9cb-0943-78d8-42f3-1cfdb5be9acc")
+	)
+	(label "+3V3C"
+		(at 220.98 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "950d5aa7-6b1a-6da0-8c23-0a4cba2e66be")
+	)
+	(wire
+		(pts
+			(xy 220.98 323.85) (xy 220.98 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd729bc3-9589-639d-905f-8260abf65143")
+	)
+	(label "GND"
+		(at 220.98 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28cab3cc-09ea-7261-6127-b202ae096639")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 265.43 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "3cd4dd63-43f8-6825-8a16-1cad6ca1f14d")
+		(property "Reference" "C4"
+			(at 268.23 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 268.23 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 265.43 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC1765A C14"
+			(at 265.43 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 265.43 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 265.43 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 265.43 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "805c016b-bb87-0351-6d4f-33e965924ae5")
+		)
+		(pin "2"
+			(uuid "8a04fedb-067a-98c5-8bdc-70987adef161")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 265.43 316.23) (xy 265.43 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48b1a56-a5c2-2b80-c423-0a64c3de6190")
+	)
+	(label "+3V3C"
+		(at 265.43 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77cdd2dc-b5ae-0458-65f0-6143fef3831f")
+	)
+	(wire
+		(pts
+			(xy 265.43 323.85) (xy 265.43 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5427ae-d173-5a3f-86ec-76cee668cd83")
+	)
+	(label "GND"
+		(at 265.43 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6698986a-da88-ce2e-a584-2547594581cc")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 308.61 320.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "01df40bc-9b9e-eb08-cd83-cc3e16529bd9")
+		(property "Reference" "C5"
+			(at 311.41 318.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 311.41 322.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 308.61 335.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 337.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC1765A C13, at U1 pin 2"
+			(at 308.61 339.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 308.61 341.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 308.61 343.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 308.61 345.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "318f3192-30ee-76bf-b673-60b14a0312d2")
+		)
+		(pin "2"
+			(uuid "cc96950b-b37b-9abd-a396-7846763f6a28")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 308.61 316.23) (xy 308.61 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0222da3-ad4d-0225-deff-87b29a67bf2e")
+	)
+	(label "+3V3C"
+		(at 308.61 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5dde437f-2b46-e9c8-22ee-73931016d25c")
+	)
+	(wire
+		(pts
+			(xy 308.61 323.85) (xy 308.61 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77504012-736b-ecf3-cc03-cfd6bce005b9")
+	)
+	(label "GND"
+		(at 308.61 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3aaef804-2978-27e7-27e3-ad0d39df435f")
+	)
+	(symbol
+		(lib_id "RPBNC:TPS7A20")
+		(at 44.45 369.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2d29d89b-0b32-cfd0-af78-51519f76241d")
+		(property "Reference" "U2"
+			(at 44.45 356.71999999999997 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS7A2033"
+			(at 44.45 383.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 44.45 384.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 386.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-noise 3.3 V LDO (10 uVrms) from E2 +5 V; U1 draws ~26 mA"
+			(at 44.45 388.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2862740"
+			(at 44.45 390.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS7A2033PDBVR"
+			(at 44.45 392.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 44.45 394.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d95652c5-1eb6-d17e-e151-ec9b95cbbe80")
+		)
+		(pin "3"
+			(uuid "8992979d-034d-1d7a-d96e-99e7a1f09dd2")
+		)
+		(pin "5"
+			(uuid "9d16d1db-3cdf-a37f-ca5d-d9d6750be16e")
+		)
+		(pin "4"
+			(uuid "c4540f5c-9de1-cd96-688e-4103f0fc38c2")
+		)
+		(pin "2"
+			(uuid "4c16d744-603d-20ea-e822-14d590949ad7")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 34.29 368.3) (xy 31.75 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43887ce6-95bb-1b20-8364-385a93baa0f7")
+	)
+	(label "+5V"
+		(at 31.75 368.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9f2b940-268e-91c1-d032-ec6bbcdf8d89")
+	)
+	(wire
+		(pts
+			(xy 34.29 370.84) (xy 31.75 370.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e1cdea-93c0-a398-5afe-c69930e59732")
+	)
+	(label "+5V"
+		(at 31.75 370.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c7f9c6d-d02a-4df7-c7eb-101a481c67a4")
+	)
+	(wire
+		(pts
+			(xy 54.61 368.3) (xy 57.15 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b36afcb-5cca-a9e8-e44c-266dd5c1e526")
+	)
+	(label "+3V3C"
+		(at 57.15 368.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46b03851-496d-ae06-41da-eab9292956b4")
+	)
+	(no_connect
+		(at 54.61 370.84)
+		(uuid "b8196bc4-ce77-048f-21c0-d0e07410cf05")
+	)
+	(wire
+		(pts
+			(xy 44.45 375.92) (xy 44.45 378.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a3d0401-ce9c-8cec-447c-3607bbc74c41")
+	)
+	(label "GND"
+		(at 44.45 378.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79a40ebf-906e-87e9-856c-ddb7b0fe0ec9")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 88.9 369.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "329e98f9-589d-2656-7d6c-4545ef0e45dc")
+		(property "Reference" "C7"
+			(at 91.7 368.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 91.7 371.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 88.9 384.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 386.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO input"
+			(at 88.9 388.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 88.9 390.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 88.9 392.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 88.9 394.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5761ecb2-b158-986b-695a-c1dacb97f704")
+		)
+		(pin "2"
+			(uuid "26854426-50bb-dad3-49e5-63236003ec2b")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 365.76) (xy 88.9 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ee55060-01c2-3e5d-4a9a-cb10321ed75c")
+	)
+	(label "+5V"
+		(at 88.9 363.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90e70c03-6b33-2482-c87c-ed17c671792d")
+	)
+	(wire
+		(pts
+			(xy 88.9 373.38) (xy 88.9 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06ab9bb-40f3-a30f-39f8-909e49d0d1e6")
+	)
+	(label "GND"
+		(at 88.9 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5fd758b-8073-a871-e76c-c29fb1e5b51b")
+	)
+	(symbol
+		(lib_id "RPBNC:C")
+		(at 133.35 369.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "53d81651-6999-73b3-3067-547f7d58f54d")
+		(property "Reference" "C8"
+			(at 136.15 368.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 136.15 371.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 133.35 384.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 386.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO output"
+			(at 133.35 388.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 133.35 390.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 133.35 392.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Basic"
+			(at 133.35 394.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fe9fb17-98b4-33b1-7d61-b40398258e3a")
+		)
+		(pin "2"
+			(uuid "273d4e06-a752-3be3-0e3f-6c10dfbe0092")
+		)
+		(instances
+			(project "RedPitaya_65-16_Clock_DIO_Breakout"
+				(path "/e2952077-c912-7b24-358e-c0e8bb87e119"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 133.35 365.76) (xy 133.35 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67294d11-6423-f446-2a4f-89edde523513")
+	)
+	(label "+3V3C"
+		(at 133.35 363.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44954e22-feed-f8ac-6287-abe3c4b78ad9")
+	)
+	(wire
+		(pts
+			(xy 133.35 373.38) (xy 133.35 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e00edc81-32eb-e4ce-8578-a24e6f8b48b7")
+	)
+	(label "GND"
+		(at 133.35 375.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1589e00-1018-532c-f597-6d8b1536a568")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

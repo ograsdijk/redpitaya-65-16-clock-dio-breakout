@@ -1,0 +1,5 @@
+Mouser Part Number,Manufacturer,Manufacturer Part Number,Description,Quantity,Customer Part Number,Per Board,Notes
+571-8815452,TE Connectivity,881545-2,"Jumper shunt 2.54 mm, 2 pos, gold, with handle",10,JP1 J12 shunt,3,2 boards need 6; 4 spares
+710-970110321,Wurth Elektronik,970110321,"Standoff M3 female/female, 11 mm, hex 5.5 mm, steel",10,H1-H4 standoff,4,2 boards need 8; 2 spares. Measure the stack height first
+534-29311,Keystone Electronics,29311,"Screw M3 x 6 mm pan head slotted, zinc steel",20,H1-H4 screw,8,2 boards need 16; 4 spares
+855-M20-7831346,Harwin,M20-7831346,"Socket 2x13, 2.54 mm, vertical THT, 8.50 mm above PCB, 3.00 mm tail, gold contacts",4,J1 J2 E1/E2 socket,2,ONLY IF JLC DID NOT FIT J1/J2 (C64320). Fit on the bottom side

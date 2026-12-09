@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "pcb": "RedPitaya_65-16_Clock_DIO_Breakout.kicad_pcb",
+  "pcb_sha256": "9b86444329ed7b67b68fdc9b8a5adeb24df7318da10473bde46bc3b6c780c54d",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "gerber_job": "RedPitaya_65-16_Clock_DIO_Breakout-job.gbrjob",
+  "pth_drill": "RedPitaya_65-16_Clock_DIO_Breakout-PTH.drl",
+  "npth_drill": "RedPitaya_65-16_Clock_DIO_Breakout-NPTH.drl",
+  "zip": "RedPitaya_65-16_Clock_DIO_Breakout_gerbers.zip",
+  "zip_sha256": "f7763634ec29efb150145701331cd732378b5983cff0813d2723e9366f0143db",
+  "files": {
+    "RedPitaya_65-16_Clock_DIO_Breakout-B_Cu.gbl": "b88fa152a5e2d6b7abb69a66a3a8eefab1f6ddb3eff770da9eab88eafb32fcb5",
+    "RedPitaya_65-16_Clock_DIO_Breakout-B_Mask.gbs": "e3f2a407799314fef1e9f2dc3662f7a76df8fb2c62e5f5a42dc9afce061ea68c",
+    "RedPitaya_65-16_Clock_DIO_Breakout-B_Paste.gbp": "f171adedc41d9ee93c8893f6f88c6349cbf0d2e382ec46c10a394394bf389fbf",
+    "RedPitaya_65-16_Clock_DIO_Breakout-B_Silkscreen.gbo": "7c215ee2e31f7a34661f911d0b75e9b6500a66c665a1d9f4fd843927308ca0b5",
+    "RedPitaya_65-16_Clock_DIO_Breakout-Edge_Cuts.gm1": "d8b99f3f02d428b0c4bd3a32856dbf0f29ecdea69d1a891f8e5e9c1049732068",
+    "RedPitaya_65-16_Clock_DIO_Breakout-F_Cu.gtl": "d7d95629893ab3c0b65f1d686592cdd1f5b8ae5f8229bde2bd659c0f58badf6f",
+    "RedPitaya_65-16_Clock_DIO_Breakout-F_Mask.gts": "2a8064dde6052750bf968fb4e12b96f7591caf60d65ebf6ab07c66de203cca14",
+    "RedPitaya_65-16_Clock_DIO_Breakout-F_Paste.gtp": "685c351458f10a4abf70fadb3a8d1b90afeafd5177f26d55acd0e38b79a1bf80",
+    "RedPitaya_65-16_Clock_DIO_Breakout-F_Silkscreen.gto": "c03b206f772c13c25c6c2c8d4c30f5f7db1b7779f18908c391da584b659246b3",
+    "RedPitaya_65-16_Clock_DIO_Breakout-In1_Cu.g1": "18d9ecacba345bf8ebfa8a667015cd311e035391847bbd19c2d4571a706f7fda",
+    "RedPitaya_65-16_Clock_DIO_Breakout-In2_Cu.g2": "cb29c4a17e0789f98b3d199cb914ad3a59fdd83c5ec9a2b9929d25dc073732db",
+    "RedPitaya_65-16_Clock_DIO_Breakout-job.gbrjob": "48f0d408222cde336103d675f2edd7d2551ea3d1fa1c128001abdc1917c80e75",
+    "RedPitaya_65-16_Clock_DIO_Breakout-NPTH.drl": "837949092cd2ff3a0a28a10ec875d7867da3ae6c8a782df2c9e7015278a5401f",
+    "RedPitaya_65-16_Clock_DIO_Breakout-PTH.drl": "4e3d2a57fb6c1a2121de7e58d2d570036fe7d8659ffdc4053591729b74590e44"
+  }
+}

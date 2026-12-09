@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RPBNC")(type "KiCad")(uri "${KIPRJMOD}/RPBNC.pretty")(options "")(descr "Project-local footprints for the Red Pitaya BNC Breakout"))
+)

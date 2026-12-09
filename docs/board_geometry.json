@@ -1,0 +1,888 @@
+{
+  "pcb_sha256": "9b86444329ed7b67b68fdc9b8a5adeb24df7318da10473bde46bc3b6c780c54d",
+  "board": {
+    "x": 6.0,
+    "y": 7.0,
+    "width": 118.0,
+    "height": 87.5
+  },
+  "footprints": {
+    "C1": {
+      "x": 21.0,
+      "y": 18.15,
+      "rotation": 0.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL10B103KB8NNNC",
+        "LCSC": "C1589",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/REF_IN",
+        "2": "/IN_P"
+      }
+    },
+    "C2": {
+      "x": 21.0,
+      "y": 19.9,
+      "rotation": 180.0,
+      "value": "10n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL10B103KB8NNNC",
+        "LCSC": "C1589",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/IN_N",
+        "2": "/IN_N_T"
+      }
+    },
+    "C3": {
+      "x": 33.6,
+      "y": 14.85,
+      "rotation": 0.0,
+      "value": "22u",
+      "footprint": "C_0805_2012Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL21A226MAQNNNE",
+        "LCSC": "C45783",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3C",
+        "2": "/GND"
+      }
+    },
+    "C4": {
+      "x": 29.9,
+      "y": 14.85,
+      "rotation": 0.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3C",
+        "2": "/GND"
+      }
+    },
+    "C5": {
+      "x": 21.6,
+      "y": 14.95,
+      "rotation": 180.0,
+      "value": "100n",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3C",
+        "2": "/GND"
+      }
+    },
+    "C7": {
+      "x": 91.4,
+      "y": 18.6,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V",
+        "2": "/GND"
+      }
+    },
+    "C8": {
+      "x": 98.6,
+      "y": 18.6,
+      "rotation": 90.0,
+      "value": "1u",
+      "footprint": "C_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "CL10A105KB8NNNC",
+        "LCSC": "C15849",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+3V3C",
+        "2": "/GND"
+      }
+    },
+    "H1": {
+      "x": 20.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "value": "M3",
+      "footprint": "MountingHole_3.2mm_M3",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {}
+    },
+    "H2": {
+      "x": 104.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "value": "M3",
+      "footprint": "MountingHole_3.2mm_M3",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {}
+    },
+    "H3": {
+      "x": 20.0,
+      "y": 26.0,
+      "rotation": 0.0,
+      "value": "M3",
+      "footprint": "MountingHole_3.2mm_M3",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {}
+    },
+    "H4": {
+      "x": 104.0,
+      "y": 26.0,
+      "rotation": 0.0,
+      "value": "M3",
+      "footprint": "MountingHole_3.2mm_M3",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {}
+    },
+    "J1": {
+      "x": 58.815,
+      "y": 77.13,
+      "rotation": 90.0,
+      "value": "E1",
+      "footprint": "PinSocket_2x13_P2.54mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "2.54-2*13PFemale",
+        "LCSC": "C64320",
+        "JLC Rotation": "0",
+        "JLC Offset": "-1.2700,-15.2400"
+      },
+      "pads": {
+        "1": "/+3V3",
+        "2": "/+3V3",
+        "3": "/DIO0_P",
+        "4": "unconnected-(J1-Pin_4-Pad4)",
+        "5": "/DIO1_P",
+        "6": "unconnected-(J1-Pin_6-Pad6)",
+        "7": "/DIO2_P",
+        "8": "unconnected-(J1-Pin_8-Pad8)",
+        "9": "/DIO3_P",
+        "10": "unconnected-(J1-Pin_10-Pad10)",
+        "11": "/DIO4_P",
+        "12": "unconnected-(J1-Pin_12-Pad12)",
+        "13": "/DIO5_P",
+        "14": "unconnected-(J1-Pin_14-Pad14)",
+        "15": "unconnected-(J1-Pin_15-Pad15)",
+        "16": "unconnected-(J1-Pin_16-Pad16)",
+        "17": "unconnected-(J1-Pin_17-Pad17)",
+        "18": "unconnected-(J1-Pin_18-Pad18)",
+        "19": "unconnected-(J1-Pin_19-Pad19)",
+        "20": "unconnected-(J1-Pin_20-Pad20)",
+        "21": "unconnected-(J1-Pin_21-Pad21)",
+        "22": "unconnected-(J1-Pin_22-Pad22)",
+        "23": "unconnected-(J1-Pin_23-Pad23)",
+        "24": "unconnected-(J1-Pin_24-Pad24)",
+        "25": "/GND",
+        "26": "/GND"
+      }
+    },
+    "J10": {
+      "x": 47.16,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO4",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO4_BNC",
+        "2": "/GND"
+      }
+    },
+    "J11": {
+      "x": 29.38,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO5",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO5_BNC",
+        "2": "/GND"
+      }
+    },
+    "J12": {
+      "x": 71.0,
+      "y": 18.6,
+      "rotation": 90.0,
+      "value": "CLK_SEL",
+      "footprint": "PinHeader_1x02_P2.54mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "PZ254V-11-02P",
+        "LCSC": "C492401",
+        "JLC Rotation": "0",
+        "JLC Offset": "0.0000,1.2700"
+      },
+      "pads": {
+        "1": "/CLK_SEL",
+        "2": "/GND"
+      }
+    },
+    "J13": {
+      "x": 64.0,
+      "y": 18.6,
+      "rotation": 0.0,
+      "value": "FAN 5V",
+      "footprint": "JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "B2B-PH-K-S(LF)(SN)",
+        "LCSC": "C131337",
+        "JLC Rotation": "180",
+        "JLC Offset": "1.0000,0.0000"
+      },
+      "pads": {
+        "1": "/+5V",
+        "2": "/GND"
+      }
+    },
+    "J2": {
+      "x": 58.815,
+      "y": 26.325,
+      "rotation": 90.0,
+      "value": "E2",
+      "footprint": "PinSocket_2x13_P2.54mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "2.54-2*13PFemale",
+        "LCSC": "C64320",
+        "JLC Rotation": "0",
+        "JLC Offset": "-1.2700,-15.2400"
+      },
+      "pads": {
+        "1": "/+5V",
+        "2": "/-5V",
+        "3": "/SPI_MOSI",
+        "4": "/SPI_MISO",
+        "5": "/SPI_SCK",
+        "6": "/SPI_CS",
+        "7": "/UART_TX",
+        "8": "/UART_RX",
+        "9": "/I2C_SCL",
+        "10": "/I2C_SDA",
+        "11": "/AIN_CM",
+        "12": "/GND",
+        "13": "/AI0",
+        "14": "/AI1",
+        "15": "/AI2",
+        "16": "/AI3",
+        "17": "/AO0",
+        "18": "/AO1",
+        "19": "/AO2",
+        "20": "/AO3",
+        "21": "/CLK_SEL",
+        "22": "/GND",
+        "23": "/CLK_P",
+        "24": "/CLK_N",
+        "25": "/GND",
+        "26": "/GND"
+      }
+    },
+    "J4": {
+      "x": 58.815,
+      "y": 8.9,
+      "rotation": -90.0,
+      "value": "E2 pass-through",
+      "footprint": "PinHeader_2x13_P2.54mm_Vertical",
+      "excluded_from_bom": true,
+      "excluded_from_position": true,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "",
+        "LCSC": "",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V",
+        "2": "/-5V",
+        "3": "/SPI_MOSI",
+        "4": "/SPI_MISO",
+        "5": "/SPI_SCK",
+        "6": "/SPI_CS",
+        "7": "/UART_TX",
+        "8": "/UART_RX",
+        "9": "/I2C_SCL",
+        "10": "/I2C_SDA",
+        "11": "/AIN_CM",
+        "12": "/GND",
+        "13": "/AI0",
+        "14": "/AI1",
+        "15": "/AI2",
+        "16": "/AI3",
+        "17": "/AO0",
+        "18": "/AO1",
+        "19": "/AO2",
+        "20": "/AO3",
+        "21": "/CLK_SEL",
+        "22": "/GND",
+        "23": "unconnected-(J4-Pin_23-Pad23)",
+        "24": "unconnected-(J4-Pin_24-Pad24)",
+        "25": "/GND",
+        "26": "/GND"
+      }
+    },
+    "J5": {
+      "x": 11.6,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "10MHz IN",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/REF_IN",
+        "2": "/GND"
+      }
+    },
+    "J6": {
+      "x": 118.28,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO0",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO0_BNC",
+        "2": "/GND"
+      }
+    },
+    "J7": {
+      "x": 100.5,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO1",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO1_BNC",
+        "2": "/GND"
+      }
+    },
+    "J8": {
+      "x": 82.72,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO2",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO2_BNC",
+        "2": "/GND"
+      }
+    },
+    "J9": {
+      "x": 64.94,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "DIO3",
+      "footprint": "BNC_SAMZO_BNC-KYWE-295-W4-N_Horizontal",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "BNC-KYWE-295-W4-N",
+        "LCSC": "C41416668",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO3_BNC",
+        "2": "/GND"
+      }
+    },
+    "JP1": {
+      "x": 18.0,
+      "y": 12.3,
+      "rotation": 90.0,
+      "value": "FILT",
+      "footprint": "PinHeader_2x03_P2.54mm_Vertical",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "2.54-2*3PPin",
+        "LCSC": "C65114",
+        "JLC Rotation": "0",
+        "JLC Offset": "1.2700,2.5400"
+      },
+      "pads": {
+        "1": "/+3V3C",
+        "2": "/+3V3C",
+        "3": "/FILTA",
+        "4": "/FILTB",
+        "5": "/GND",
+        "6": "/GND"
+      }
+    },
+    "R1": {
+      "x": 18.1,
+      "y": 17.75,
+      "rotation": 90.0,
+      "value": "49.9",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF499JT5E",
+        "LCSC": "C23185",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/REF_IN",
+        "2": "/GND"
+      }
+    },
+    "R10": {
+      "x": 25.2,
+      "y": 21.2,
+      "rotation": 0.0,
+      "value": "330k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF3303T5E",
+        "LCSC": "C23137",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/FILTB",
+        "2": "/GND"
+      }
+    },
+    "R2": {
+      "x": 18.1,
+      "y": 20.8,
+      "rotation": 90.0,
+      "value": "49.9",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF499JT5E",
+        "LCSC": "C23185",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/IN_N_T",
+        "2": "/GND"
+      }
+    },
+    "R20": {
+      "x": 118.28,
+      "y": 85.8,
+      "rotation": -90.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO0_P",
+        "2": "/DIO0_BNC"
+      }
+    },
+    "R21": {
+      "x": 97.2,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO1_P",
+        "2": "/DIO1_BNC"
+      }
+    },
+    "R22": {
+      "x": 79.42,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO2_P",
+        "2": "/DIO2_BNC"
+      }
+    },
+    "R23": {
+      "x": 61.64,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO3_P",
+        "2": "/DIO3_BNC"
+      }
+    },
+    "R24": {
+      "x": 43.86,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO4_P",
+        "2": "/DIO4_BNC"
+      }
+    },
+    "R25": {
+      "x": 26.08,
+      "y": 89.0,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/DIO5_P",
+        "2": "/DIO5_BNC"
+      }
+    },
+    "R3": {
+      "x": 31.0,
+      "y": 16.8,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/OUT1_P",
+        "2": "/CLK_P"
+      }
+    },
+    "R4": {
+      "x": 31.0,
+      "y": 18.4,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/OUT1_N",
+        "2": "/CLK_N"
+      }
+    },
+    "R5": {
+      "x": 31.57,
+      "y": 24.0,
+      "rotation": 0.0,
+      "value": "100",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF1000T5E",
+        "LCSC": "C22775",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/CLK_P",
+        "2": "/CLK_N"
+      }
+    },
+    "R7": {
+      "x": 28.4,
+      "y": 21.2,
+      "rotation": 0.0,
+      "value": "0",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF0000T5E",
+        "LCSC": "C21189",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/SD2",
+        "2": "/+3V3C"
+      }
+    },
+    "R9": {
+      "x": 25.8,
+      "y": 11.1,
+      "rotation": 90.0,
+      "value": "330k",
+      "footprint": "R_0603_1608Metric",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "0603WAF3303T5E",
+        "LCSC": "C23137",
+        "JLC Rotation": "",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/FILTA",
+        "2": "/GND"
+      }
+    },
+    "U1": {
+      "x": 26.0,
+      "y": 18.0,
+      "rotation": 0.0,
+      "value": "LTC6957-2",
+      "footprint": "MSOP-12_3x4.039mm_P0.65mm",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "LTC6957IMS-2#TRPBF",
+        "LCSC": "C689886",
+        "JLC Rotation": "270",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/FILTA",
+        "2": "/+3V3C",
+        "3": "/IN_P",
+        "4": "/IN_N",
+        "5": "/GND",
+        "6": "/FILTB",
+        "7": "/SD2",
+        "8": "unconnected-(U1-OUT2+-Pad8)",
+        "9": "unconnected-(U1-OUT2--Pad9)",
+        "10": "/OUT1_N",
+        "11": "/OUT1_P",
+        "12": "/GND"
+      }
+    },
+    "U2": {
+      "x": 95.0,
+      "y": 18.6,
+      "rotation": 0.0,
+      "value": "TPS7A2033",
+      "footprint": "SOT-23-5",
+      "excluded_from_bom": false,
+      "excluded_from_position": false,
+      "fields": {
+        "Manufacturer": "",
+        "MPN": "TPS7A2033PDBVR",
+        "LCSC": "C2862740",
+        "JLC Rotation": "180",
+        "JLC Offset": ""
+      },
+      "pads": {
+        "1": "/+5V",
+        "2": "/GND",
+        "3": "/+5V",
+        "4": "unconnected-(U2-NC-Pad4)",
+        "5": "/+3V3C"
+      }
+    }
+  }
+}
