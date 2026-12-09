@@ -98,8 +98,15 @@ decision and its source.
 - **`audit_bom.py`:** BOM/CPL/hand-fit coverage.
 - **`verify_fab_package.py`:** Gerbers and drills against the 4-layer stack.
 
-**Status:** rev A designed and released in `fab/`. No order has been placed, and
-nothing has been built or measured.
+**Status:** rev A built and bench-tested; the test results are still to be written
+up here.
+
+- **Order:** 5 boards, JLCPCB order W2026102805343869, approved 2026-10-27, shipped
+  2026-11-12. They were made from the files then named `RedPitaya_BNC_Breakout_RevA`,
+  which match tag `rev-a-as-built` (commit 19834a4).
+- **Since then:** commit bf8e69e brought the silkscreen to JLC's minimums and moved 13
+  GND stitching vias out from under text. Pads, tracks, BOM and CPL are unchanged, but
+  `fab/` on `main` no longer matches the boards you have. It is for the next order.
 
 ## Files
 
